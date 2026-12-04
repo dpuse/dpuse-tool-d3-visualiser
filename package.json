@@ -1,6 +1,6 @@
 {
     "name": "@dpuse/dpuse-tool-d3-visualiser",
-    "version": "1.0.149",
+    "version": "1.0.150",
     "private": false,
     "description": "A TypeScript wrapper for D3, TanStack Charts, and Unovis that implements the Data Positioning chart-rendering interface, providing ERD (dagre), Sankey (d3-sankey), chord (Unovis), network (d3-force), tree (d3-hierarchy), and bar chart (TanStack Charts) renderers.",
     "license": "MIT",
@@ -97,7 +97,7 @@
         "vite": "^8.4.0",
         "vite-plugin-dts": "^5.1.2",
         "vitest": "^5.1.2",
-        "wrangler": "^4.169.0"
+        "wrangler": "^4.171.0"
     },
     "overrides": {
         "d3-array": "^3.2.4",
