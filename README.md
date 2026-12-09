@@ -18,15 +18,9 @@ A TypeScript wrapper for D3, TanStack Charts, and Unovis that implements the Dat
 
 ## About DPUse
 
-DPUse (Data Positioning & Use) is a browser-based app that helps you prepare your data for use in two main steps: Sourcing and Contextualising. Once your data is contextualised, Presentations and Cookbooks give you two ways to put it to use.
+DPUse (Data Positioning & Use) is a browser-based app that gathers your data and puts it in context. You can then explore it through ready-made presentations or follow recipes to build your own data apps.
 
-**Sourcing** uses Connectors to link to applications, databases, file stores, and curated datasets. These Connections help you set up tabular Data Views from your sources.
-
-**Contextualising** maps events from your Data Views to detailed Context Models. These models give the DPUse Engine the structure it needs to create clear transactions, facts, or observations.
-
-**Presentations** use ready-made Presenters to show your contextualised data in a meaningful way as soon as it's ready.
-
-**Cookbooks** of Recipes guide you in building Data Apps, and additional Presenters, with your contextualised data using your preferred tools.
+Read more in [About DPUse](https://www.dpuse.app/guide/getting-started/what-is-dpuse).
 
 ## Introduction
 
@@ -59,7 +53,7 @@ This [package](https://www.npmjs.com/package/@dpuse/dpuse-tool-d3-visualiser) is
 npm install @dpuse/dpuse-tool-d3-visualiser
 ```
 
-_Requires [Node.js](https://nodejs.org/) 24 or later, [npm](https://www.npmjs.com/) 12 or later._
+_Requires [Node.js](https://nodejs.org/) 26 or later, [npm](https://www.npmjs.com/) 12 or later._
 
 To work on the source instead, clone this repository.
 
@@ -158,73 +152,73 @@ License data is updated each time `npm run document` is run, using [CycloneDX](h
 The dependency tree below shows how each package in the table above is reached — direct and transitive — along with its installed version, release date, and update status. A package that does not ship itself, such as one whose parts are bundled separately, is left out and what ships beneath it is shown in its place. Packages flagged ❗ have a newer version available; ⚠️ indicates a package that hasn't been updated in the last 6 months or longer. Neither flag necessarily indicates a problem: we let new releases stabilise before upgrading, and some packages are mature and stable (have limited or no dependencies), so they require no active development.
 
 - **[@dagrejs/dagre](https://github.com/dagrejs/dagre)** 3.1.4 — this month: 2026-11-24
-- **[@tanstack/charts](https://github.com/TanStack/charts)** 1.5.0 — this month: 2026-11-07
-    - **[d3-array](https://github.com/d3/d3-array)** 3.2.4 — 41 mths ago: 2023-05-30 ⚠️ → latest: 3.2.5 — this month: 2026-11-03 ❗
+- **[@tanstack/charts](https://github.com/TanStack/charts)** 1.5.0 — 1 mth ago: 2026-11-07
+    - **[d3-array](https://github.com/d3/d3-array)** 3.2.4 — 42 mths ago: 2023-05-30 ⚠️ → latest: 3.2.5 — 1 mth ago: 2026-11-03 ❗
         - **[internmap](https://github.com/mbostock/internmap)** 2.0.3 — 62 mths ago: 2021-09-20 ⚠️
-    - **[d3-dispatch](https://github.com/d3/d3-dispatch)** 3.0.1 — 65 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-    - **[d3-drag](https://github.com/d3/d3-drag)** 3.0.1 — this month: 2026-11-03
-    - **[d3-interpolate](https://github.com/d3/d3-interpolate)** 3.0.1 — 65 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-    - **[d3-selection](https://github.com/d3/d3-selection)** 3.0.1 — this month: 2026-11-03
-    - **[d3-transition](https://github.com/d3/d3-transition)** 3.0.1 — 65 mths ago: 2021-06-09 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-    - **[d3-quadtree](https://github.com/d3/d3-quadtree)** 3.0.1 — 65 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-    - **[d3-timer](https://github.com/d3/d3-timer)** 3.0.1 — 65 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-    - **[d3-sankey](https://github.com/d3/d3-sankey)** 0.12.3 — 86 mths ago: 2019-09-02 ⚠️
-    - **[d3-scale](https://github.com/d3/d3-scale)** 4.0.2 — 62 mths ago: 2021-09-24 ⚠️ → latest: 4.0.3 — this month: 2026-11-03 ❗
-        - **[d3-array](https://github.com/d3/d3-array)** 3.2.4 — 41 mths ago: 2023-05-30 ⚠️ → latest: 3.2.5 — this month: 2026-11-03 ❗
-        - **[d3-format](https://github.com/d3/d3-format)** 3.1.2 — 10 mths ago: 2026-01-14 ⚠️ → latest: 3.1.3 — this month: 2026-11-03 ❗
-        - **[d3-interpolate](https://github.com/d3/d3-interpolate)** 3.0.1 — 65 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-    - **[d3-shape](https://github.com/d3/d3-shape)** 3.2.1 — this month: 2026-11-03
+    - **[d3-dispatch](https://github.com/d3/d3-dispatch)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-drag](https://github.com/d3/d3-drag)** 3.0.1 — 1 mth ago: 2026-11-03
+    - **[d3-interpolate](https://github.com/d3/d3-interpolate)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-selection](https://github.com/d3/d3-selection)** 3.0.1 — 1 mth ago: 2026-11-03
+    - **[d3-transition](https://github.com/d3/d3-transition)** 3.0.1 — 66 mths ago: 2021-06-09 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-quadtree](https://github.com/d3/d3-quadtree)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-timer](https://github.com/d3/d3-timer)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-sankey](https://github.com/d3/d3-sankey)** 0.12.3 — 87 mths ago: 2019-09-02 ⚠️
+    - **[d3-scale](https://github.com/d3/d3-scale)** 4.0.2 — 62 mths ago: 2021-09-24 ⚠️ → latest: 4.0.3 — 1 mth ago: 2026-11-03 ❗
+        - **[d3-array](https://github.com/d3/d3-array)** 3.2.4 — 42 mths ago: 2023-05-30 ⚠️ → latest: 3.2.5 — 1 mth ago: 2026-11-03 ❗
+        - **[d3-format](https://github.com/d3/d3-format)** 3.1.2 — 10 mths ago: 2026-01-14 ⚠️ → latest: 3.1.3 — 1 mth ago: 2026-11-03 ❗
+        - **[d3-interpolate](https://github.com/d3/d3-interpolate)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-shape](https://github.com/d3/d3-shape)** 3.2.1 — 1 mth ago: 2026-11-03
 - **[@unovis/ts](https://github.com/f5/unovis)** 1.8.1 — this month: 2026-11-10
-    - **[d3-array](https://github.com/d3/d3-array)** 3.2.4 — 41 mths ago: 2023-05-30 ⚠️ → latest: 3.2.5 — this month: 2026-11-03 ❗
-    - **[d3-chord](https://github.com/d3/d3-chord)** 3.0.2 — this month: 2026-11-03
-        - **[d3-path](https://github.com/d3/d3-path)** 3.1.1 — this month: 2026-11-03
-    - **[d3-color](https://github.com/d3/d3-color)** 3.1.0 — 56 mths ago: 2022-03-28 ⚠️ → latest: 3.1.1 — this month: 2026-11-03 ❗
-    - **[d3-drag](https://github.com/d3/d3-drag)** 3.0.1 — this month: 2026-11-03
-    - **[d3-ease](https://github.com/d3/d3-ease)** 3.0.1 — 65 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-    - **[d3-force](https://github.com/d3/d3-force)** 3.0.1 — this month: 2026-11-03
-    - **[d3-hierarchy](https://github.com/d3/d3-hierarchy)** 3.1.3 — this month: 2026-11-03
-    - **[d3-interpolate](https://github.com/d3/d3-interpolate)** 3.0.1 — 65 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-        - **[d3-color](https://github.com/d3/d3-color)** 3.1.0 — 56 mths ago: 2022-03-28 ⚠️ → latest: 3.1.1 — this month: 2026-11-03 ❗
-    - **[d3-path](https://github.com/d3/d3-path)** 3.1.1 — this month: 2026-11-03
-    - **[d3-sankey](https://github.com/d3/d3-sankey)** 0.12.3 — 86 mths ago: 2019-09-02 ⚠️
-    - **[d3-scale](https://github.com/d3/d3-scale)** 4.0.3 — this month: 2026-11-03
-    - **[d3-selection](https://github.com/d3/d3-selection)** 3.0.1 — this month: 2026-11-03
-    - **[d3-shape](https://github.com/d3/d3-shape)** 3.2.1 — this month: 2026-11-03
-    - **[d3-timer](https://github.com/d3/d3-timer)** 3.0.1 — 65 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-    - **[d3-transition](https://github.com/d3/d3-transition)** 3.0.1 — 65 mths ago: 2021-06-09 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-        - **[d3-color](https://github.com/d3/d3-color)** 3.1.0 — 56 mths ago: 2022-03-28 ⚠️ → latest: 3.1.1 — this month: 2026-11-03 ❗
-        - **[d3-dispatch](https://github.com/d3/d3-dispatch)** 3.0.1 — 65 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-        - **[d3-ease](https://github.com/d3/d3-ease)** 3.0.1 — 65 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-        - **[d3-interpolate](https://github.com/d3/d3-interpolate)** 3.0.1 — 65 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-        - **[d3-selection](https://github.com/d3/d3-selection)** 3.0.1 — this month: 2026-11-03
-        - **[d3-timer](https://github.com/d3/d3-timer)** 3.0.1 — 65 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-    - **[d3-zoom](https://github.com/d3/d3-zoom)** 3.0.1 — this month: 2026-11-03
-    - **[stylis](https://github.com/thysultan/stylis.js)** 4.2.0 — 42 mths ago: 2023-05-05 ⚠️ → latest: 4.4.0 — 7 mths ago: 2026-04-19 ⚠️ ❗
+    - **[d3-array](https://github.com/d3/d3-array)** 3.2.4 — 42 mths ago: 2023-05-30 ⚠️ → latest: 3.2.5 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-chord](https://github.com/d3/d3-chord)** 3.0.2 — 1 mth ago: 2026-11-03
+        - **[d3-path](https://github.com/d3/d3-path)** 3.1.1 — 1 mth ago: 2026-11-03
+    - **[d3-color](https://github.com/d3/d3-color)** 3.1.0 — 56 mths ago: 2022-03-28 ⚠️ → latest: 3.1.1 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-drag](https://github.com/d3/d3-drag)** 3.0.1 — 1 mth ago: 2026-11-03
+    - **[d3-ease](https://github.com/d3/d3-ease)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-force](https://github.com/d3/d3-force)** 3.0.1 — 1 mth ago: 2026-11-03
+    - **[d3-hierarchy](https://github.com/d3/d3-hierarchy)** 3.1.3 — 1 mth ago: 2026-11-03
+    - **[d3-interpolate](https://github.com/d3/d3-interpolate)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+        - **[d3-color](https://github.com/d3/d3-color)** 3.1.0 — 56 mths ago: 2022-03-28 ⚠️ → latest: 3.1.1 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-path](https://github.com/d3/d3-path)** 3.1.1 — 1 mth ago: 2026-11-03
+    - **[d3-sankey](https://github.com/d3/d3-sankey)** 0.12.3 — 87 mths ago: 2019-09-02 ⚠️
+    - **[d3-scale](https://github.com/d3/d3-scale)** 4.0.3 — 1 mth ago: 2026-11-03
+    - **[d3-selection](https://github.com/d3/d3-selection)** 3.0.1 — 1 mth ago: 2026-11-03
+    - **[d3-shape](https://github.com/d3/d3-shape)** 3.2.1 — 1 mth ago: 2026-11-03
+    - **[d3-timer](https://github.com/d3/d3-timer)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-transition](https://github.com/d3/d3-transition)** 3.0.1 — 66 mths ago: 2021-06-09 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+        - **[d3-color](https://github.com/d3/d3-color)** 3.1.0 — 56 mths ago: 2022-03-28 ⚠️ → latest: 3.1.1 — 1 mth ago: 2026-11-03 ❗
+        - **[d3-dispatch](https://github.com/d3/d3-dispatch)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+        - **[d3-ease](https://github.com/d3/d3-ease)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+        - **[d3-interpolate](https://github.com/d3/d3-interpolate)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+        - **[d3-selection](https://github.com/d3/d3-selection)** 3.0.1 — 1 mth ago: 2026-11-03
+        - **[d3-timer](https://github.com/d3/d3-timer)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-zoom](https://github.com/d3/d3-zoom)** 3.0.1 — 1 mth ago: 2026-11-03
+    - **[stylis](https://github.com/thysultan/stylis.js)** 4.2.0 — 43 mths ago: 2023-05-05 ⚠️ → latest: 4.4.0 — 7 mths ago: 2026-04-19 ⚠️ ❗
     - **[throttle-debounce](https://github.com/niksy/throttle-debounce)** 5.0.2 — 29 mths ago: 2024-06-24 ⚠️
-- **[d3-drag](https://github.com/d3/d3-drag)** 3.0.1 — this month: 2026-11-03
-    - **[d3-dispatch](https://github.com/d3/d3-dispatch)** 3.0.1 — 65 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-    - **[d3-selection](https://github.com/d3/d3-selection)** 3.0.1 — this month: 2026-11-03
-- **[d3-force](https://github.com/d3/d3-force)** 3.0.1 — this month: 2026-11-03
-    - **[d3-dispatch](https://github.com/d3/d3-dispatch)** 3.0.1 — 65 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-    - **[d3-quadtree](https://github.com/d3/d3-quadtree)** 3.0.1 — 65 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-    - **[d3-timer](https://github.com/d3/d3-timer)** 3.0.1 — 65 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-- **[d3-hierarchy](https://github.com/d3/d3-hierarchy)** 3.1.3 — this month: 2026-11-03
-- **[d3-sankey](https://github.com/d3/d3-sankey)** 0.12.3 — 86 mths ago: 2019-09-02 ⚠️
-    - **[d3-array](https://github.com/d3/d3-array)** 3.2.4 — 41 mths ago: 2023-05-30 ⚠️ → latest: 3.2.5 — this month: 2026-11-03 ❗
-    - **[d3-shape](https://github.com/d3/d3-shape)** 3.2.1 — this month: 2026-11-03
-- **[d3-scale](https://github.com/d3/d3-scale)** 4.0.3 — this month: 2026-11-03
-    - **[d3-array](https://github.com/d3/d3-array)** 3.2.4 — 41 mths ago: 2023-05-30 ⚠️ → latest: 3.2.5 — this month: 2026-11-03 ❗
-    - **[d3-format](https://github.com/d3/d3-format)** 3.1.2 — 10 mths ago: 2026-01-14 ⚠️ → latest: 3.1.3 — this month: 2026-11-03 ❗
-    - **[d3-interpolate](https://github.com/d3/d3-interpolate)** 3.0.1 — 65 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-- **[d3-selection](https://github.com/d3/d3-selection)** 3.0.1 — this month: 2026-11-03
-- **[d3-shape](https://github.com/d3/d3-shape)** 3.2.1 — this month: 2026-11-03
-    - **[d3-path](https://github.com/d3/d3-path)** 3.1.1 — this month: 2026-11-03
-- **[d3-zoom](https://github.com/d3/d3-zoom)** 3.0.1 — this month: 2026-11-03
-    - **[d3-dispatch](https://github.com/d3/d3-dispatch)** 3.0.1 — 65 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-    - **[d3-drag](https://github.com/d3/d3-drag)** 3.0.1 — this month: 2026-11-03
-    - **[d3-interpolate](https://github.com/d3/d3-interpolate)** 3.0.1 — 65 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
-    - **[d3-selection](https://github.com/d3/d3-selection)** 3.0.1 — this month: 2026-11-03
-    - **[d3-transition](https://github.com/d3/d3-transition)** 3.0.1 — 65 mths ago: 2021-06-09 ⚠️ → latest: 3.0.2 — this month: 2026-11-03 ❗
+- **[d3-drag](https://github.com/d3/d3-drag)** 3.0.1 — 1 mth ago: 2026-11-03
+    - **[d3-dispatch](https://github.com/d3/d3-dispatch)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-selection](https://github.com/d3/d3-selection)** 3.0.1 — 1 mth ago: 2026-11-03
+- **[d3-force](https://github.com/d3/d3-force)** 3.0.1 — 1 mth ago: 2026-11-03
+    - **[d3-dispatch](https://github.com/d3/d3-dispatch)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-quadtree](https://github.com/d3/d3-quadtree)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-timer](https://github.com/d3/d3-timer)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+- **[d3-hierarchy](https://github.com/d3/d3-hierarchy)** 3.1.3 — 1 mth ago: 2026-11-03
+- **[d3-sankey](https://github.com/d3/d3-sankey)** 0.12.3 — 87 mths ago: 2019-09-02 ⚠️
+    - **[d3-array](https://github.com/d3/d3-array)** 3.2.4 — 42 mths ago: 2023-05-30 ⚠️ → latest: 3.2.5 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-shape](https://github.com/d3/d3-shape)** 3.2.1 — 1 mth ago: 2026-11-03
+- **[d3-scale](https://github.com/d3/d3-scale)** 4.0.3 — 1 mth ago: 2026-11-03
+    - **[d3-array](https://github.com/d3/d3-array)** 3.2.4 — 42 mths ago: 2023-05-30 ⚠️ → latest: 3.2.5 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-format](https://github.com/d3/d3-format)** 3.1.2 — 10 mths ago: 2026-01-14 ⚠️ → latest: 3.1.3 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-interpolate](https://github.com/d3/d3-interpolate)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+- **[d3-selection](https://github.com/d3/d3-selection)** 3.0.1 — 1 mth ago: 2026-11-03
+- **[d3-shape](https://github.com/d3/d3-shape)** 3.2.1 — 1 mth ago: 2026-11-03
+    - **[d3-path](https://github.com/d3/d3-path)** 3.1.1 — 1 mth ago: 2026-11-03
+- **[d3-zoom](https://github.com/d3/d3-zoom)** 3.0.1 — 1 mth ago: 2026-11-03
+    - **[d3-dispatch](https://github.com/d3/d3-dispatch)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-drag](https://github.com/d3/d3-drag)** 3.0.1 — 1 mth ago: 2026-11-03
+    - **[d3-interpolate](https://github.com/d3/d3-interpolate)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-selection](https://github.com/d3/d3-selection)** 3.0.1 — 1 mth ago: 2026-11-03
+    - **[d3-transition](https://github.com/d3/d3-transition)** 3.0.1 — 66 mths ago: 2021-06-09 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
 
 <!-- DEPENDENCY_LICENSES_END -->
 
