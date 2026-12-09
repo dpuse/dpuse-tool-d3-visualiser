@@ -76,7 +76,7 @@
         "d3-zoom": "^3.0.1"
     },
     "devDependencies": {
-        "@dpuse/dpuse-development": "^1.1.105",
+        "@dpuse/dpuse-development": "^1.1.111",
         "@dpuse/eslint-config-dpuse": "^1.1.108",
         "@types/d3-drag": "^3.0.7",
         "@types/d3-force": "^3.0.10",
