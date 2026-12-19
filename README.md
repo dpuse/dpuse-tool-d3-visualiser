@@ -118,41 +118,41 @@ const view = d3Tool.renderSankeyDiagram(data, renderTo);
 
 License data is updated each time `npm run document` is run, using [CycloneDX](https://github.com/CycloneDX/cyclonedx-node-npm). The following table lists every package whose code, styles or assets are included in this project's build, as recorded by the build itself. Modules loaded at run time are not included; each documents its own. These dependencies have been checked and confirmed to use Apache-2.0, BSD-3-Clause, ISC, or MIT, all of which allow commercial use. All are used as published. Where the build has to adjust a dependency so it can be bundled, the adjustment only affects how its files are located and loaded, never what the code does. Developers cloning this repository should independently verify development dependencies.
 
-| Dependency                                                      | Version | License(s)   | Document                                                          |
-| :-------------------------------------------------------------- | :-----: | :----------- | :---------------------------------------------------------------- |
-| [@dagrejs/dagre](https://github.com/dagrejs/dagre)              |  3.1.4  | MIT          | [LICENSE](licenses/downloads/@dagrejs/dagre@3.1.4-LICENSE.txt)    |
-| [@tanstack/charts](https://github.com/TanStack/charts)          |  1.5.0  | MIT          | [LICENSE](licenses/downloads/@tanstack/charts@1.5.0-LICENSE.txt)  |
-| [@unovis/ts](https://github.com/f5/unovis)                      |  1.8.1  | Apache-2.0   | [LICENSE](licenses/downloads/@unovis/ts@1.8.1-LICENSE.txt)        |
-| [d3-array](https://github.com/d3/d3-array)                      |  3.2.4  | ISC          | [LICENSE](licenses/downloads/d3-array@3.2.4-LICENSE.txt)          |
-| [d3-chord](https://github.com/d3/d3-chord)                      |  3.0.2  | ISC          | [LICENSE](licenses/downloads/d3-chord@3.0.2-LICENSE.txt)          |
-| [d3-color](https://github.com/d3/d3-color)                      |  3.1.0  | ISC          | [LICENSE](licenses/downloads/d3-color@3.1.0-LICENSE.txt)          |
-| [d3-dispatch](https://github.com/d3/d3-dispatch)                |  3.0.1  | ISC          | [LICENSE](licenses/downloads/d3-dispatch@3.0.1-LICENSE.txt)       |
-| [d3-drag](https://github.com/d3/d3-drag)                        |  3.0.1  | ISC          | [LICENSE](licenses/downloads/d3-drag@3.0.1-LICENSE.txt)           |
-| [d3-ease](https://github.com/d3/d3-ease)                        |  3.0.1  | BSD-3-Clause | [LICENSE](licenses/downloads/d3-ease@3.0.1-LICENSE.txt)           |
-| [d3-force](https://github.com/d3/d3-force)                      |  3.0.1  | ISC          | [LICENSE](licenses/downloads/d3-force@3.0.1-LICENSE.txt)          |
-| [d3-format](https://github.com/d3/d3-format)                    |  3.1.2  | ISC          | [LICENSE](licenses/downloads/d3-format@3.1.2-LICENSE.txt)         |
-| [d3-hierarchy](https://github.com/d3/d3-hierarchy)              |  3.1.3  | ISC          | [LICENSE](licenses/downloads/d3-hierarchy@3.1.3-LICENSE.txt)      |
-| [d3-interpolate](https://github.com/d3/d3-interpolate)          |  3.0.1  | ISC          | [LICENSE](licenses/downloads/d3-interpolate@3.0.1-LICENSE.txt)    |
-| [d3-path](https://github.com/d3/d3-path)                        |  3.1.1  | ISC          | [LICENSE](licenses/downloads/d3-path@3.1.1-LICENSE.txt)           |
-| [d3-quadtree](https://github.com/d3/d3-quadtree)                |  3.0.1  | ISC          | [LICENSE](licenses/downloads/d3-quadtree@3.0.1-LICENSE.txt)       |
-| [d3-sankey](https://github.com/d3/d3-sankey)                    | 0.12.3  | BSD-3-Clause | [LICENSE](licenses/downloads/d3-sankey@0.12.3-LICENSE.txt)        |
-| [d3-scale](https://github.com/d3/d3-scale)                      |  4.0.2  | ISC          | [LICENSE](licenses/downloads/d3-scale@4.0.2-LICENSE.txt)          |
-| [d3-scale](https://github.com/d3/d3-scale)                      |  4.0.3  | ISC          | [LICENSE](licenses/downloads/d3-scale@4.0.3-LICENSE.txt)          |
-| [d3-selection](https://github.com/d3/d3-selection)              |  3.0.1  | ISC          | [LICENSE](licenses/downloads/d3-selection@3.0.1-LICENSE.txt)      |
-| [d3-shape](https://github.com/d3/d3-shape)                      |  3.2.1  | ISC          | [LICENSE](licenses/downloads/d3-shape@3.2.1-LICENSE.txt)          |
-| [d3-timer](https://github.com/d3/d3-timer)                      |  3.0.1  | ISC          | [LICENSE](licenses/downloads/d3-timer@3.0.1-LICENSE.txt)          |
-| [d3-transition](https://github.com/d3/d3-transition)            |  3.0.1  | ISC          | [LICENSE](licenses/downloads/d3-transition@3.0.1-LICENSE.txt)     |
-| [d3-zoom](https://github.com/d3/d3-zoom)                        |  3.0.1  | ISC          | [LICENSE](licenses/downloads/d3-zoom@3.0.1-LICENSE.txt)           |
-| [internmap](https://github.com/mbostock/internmap)              |  2.0.3  | ISC          | [LICENSE](licenses/downloads/internmap@2.0.3-LICENSE.txt)         |
-| [stylis](https://github.com/thysultan/stylis.js)                |  4.2.0  | MIT          | [LICENSE](licenses/downloads/stylis@4.2.0-LICENSE.txt)            |
-| [throttle-debounce](https://github.com/niksy/throttle-debounce) |  5.0.2  | MIT          | [LICENSE](licenses/downloads/throttle-debounce@5.0.2-LICENSE.txt) |
+| Dependency                                                      | Version | License(s)   | Document                                                                                                                      |
+| :-------------------------------------------------------------- | :-----: | :----------- | :---------------------------------------------------------------------------------------------------------------------------- |
+| [@dagrejs/dagre](https://github.com/dagrejs/dagre)              |  3.1.5  | MIT          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/@dagrejs/dagre@3.1.5-LICENSE.txt)    |
+| [@tanstack/charts](https://github.com/TanStack/charts)          |  1.5.1  | MIT          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/@tanstack/charts@1.5.1-LICENSE.txt)  |
+| [@unovis/ts](https://github.com/f5/unovis)                      |  1.9.0  | Apache-2.0   | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/@unovis/ts@1.9.0-LICENSE.txt)        |
+| [d3-array](https://github.com/d3/d3-array)                      |  3.2.4  | ISC          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-array@3.2.4-LICENSE.txt)          |
+| [d3-chord](https://github.com/d3/d3-chord)                      |  3.0.2  | ISC          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-chord@3.0.2-LICENSE.txt)          |
+| [d3-color](https://github.com/d3/d3-color)                      |  3.1.0  | ISC          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-color@3.1.0-LICENSE.txt)          |
+| [d3-dispatch](https://github.com/d3/d3-dispatch)                |  3.0.1  | ISC          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-dispatch@3.0.1-LICENSE.txt)       |
+| [d3-drag](https://github.com/d3/d3-drag)                        |  3.0.1  | ISC          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-drag@3.0.1-LICENSE.txt)           |
+| [d3-ease](https://github.com/d3/d3-ease)                        |  3.0.1  | BSD-3-Clause | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-ease@3.0.1-LICENSE.txt)           |
+| [d3-force](https://github.com/d3/d3-force)                      |  3.0.1  | ISC          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-force@3.0.1-LICENSE.txt)          |
+| [d3-format](https://github.com/d3/d3-format)                    |  3.1.2  | ISC          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-format@3.1.2-LICENSE.txt)         |
+| [d3-hierarchy](https://github.com/d3/d3-hierarchy)              |  3.1.3  | ISC          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-hierarchy@3.1.3-LICENSE.txt)      |
+| [d3-interpolate](https://github.com/d3/d3-interpolate)          |  3.0.1  | ISC          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-interpolate@3.0.1-LICENSE.txt)    |
+| [d3-path](https://github.com/d3/d3-path)                        |  3.1.1  | ISC          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-path@3.1.1-LICENSE.txt)           |
+| [d3-quadtree](https://github.com/d3/d3-quadtree)                |  3.0.1  | ISC          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-quadtree@3.0.1-LICENSE.txt)       |
+| [d3-sankey](https://github.com/d3/d3-sankey)                    | 0.12.3  | BSD-3-Clause | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-sankey@0.12.3-LICENSE.txt)        |
+| [d3-scale](https://github.com/d3/d3-scale)                      |  4.0.2  | ISC          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-scale@4.0.2-LICENSE.txt)          |
+| [d3-scale](https://github.com/d3/d3-scale)                      |  4.0.3  | ISC          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-scale@4.0.3-LICENSE.txt)          |
+| [d3-selection](https://github.com/d3/d3-selection)              |  3.0.1  | ISC          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-selection@3.0.1-LICENSE.txt)      |
+| [d3-shape](https://github.com/d3/d3-shape)                      |  3.2.1  | ISC          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-shape@3.2.1-LICENSE.txt)          |
+| [d3-timer](https://github.com/d3/d3-timer)                      |  3.0.1  | ISC          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-timer@3.0.1-LICENSE.txt)          |
+| [d3-transition](https://github.com/d3/d3-transition)            |  3.0.1  | ISC          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-transition@3.0.1-LICENSE.txt)     |
+| [d3-zoom](https://github.com/d3/d3-zoom)                        |  3.0.1  | ISC          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/d3-zoom@3.0.1-LICENSE.txt)           |
+| [internmap](https://github.com/mbostock/internmap)              |  2.0.3  | ISC          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/internmap@2.0.3-LICENSE.txt)         |
+| [stylis](https://github.com/thysultan/stylis.js)                |  4.2.0  | MIT          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/stylis@4.2.0-LICENSE.txt)            |
+| [throttle-debounce](https://github.com/niksy/throttle-debounce) |  5.0.2  | MIT          | [LICENSE](https://github.com/dpuse/dpuse-tool-d3-visualiser/blob/main/licenses/downloads/throttle-debounce@5.0.2-LICENSE.txt) |
 
 ### Dependency Tree
 
 The dependency tree below shows how each package in the table above is reached — direct and transitive — along with its installed version, release date, and update status. A package that does not ship itself, such as one whose parts are bundled separately, is left out and what ships beneath it is shown in its place. Packages flagged ❗ have a newer version available; ⚠️ indicates a package that hasn't been updated in the last 6 months or longer. Neither flag necessarily indicates a problem: we let new releases stabilise before upgrading, and some packages are mature and stable (have limited or no dependencies), so they require no active development.
 
-- **[@dagrejs/dagre](https://github.com/dagrejs/dagre)** 3.1.4 — this month: 2026-11-24
-- **[@tanstack/charts](https://github.com/TanStack/charts)** 1.5.0 — 1 mth ago: 2026-11-07
+- **[@dagrejs/dagre](https://github.com/dagrejs/dagre)** 3.1.5 — this month: 2026-12-11
+- **[@tanstack/charts](https://github.com/TanStack/charts)** 1.5.1 — this month: 2026-12-15
     - **[d3-array](https://github.com/d3/d3-array)** 3.2.4 — 42 mths ago: 2023-05-30 ⚠️ → latest: 3.2.5 — 1 mth ago: 2026-11-03 ❗
         - **[internmap](https://github.com/mbostock/internmap)** 2.0.3 — 62 mths ago: 2021-09-20 ⚠️
     - **[d3-dispatch](https://github.com/d3/d3-dispatch)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
@@ -165,10 +165,10 @@ The dependency tree below shows how each package in the table above is reached �
     - **[d3-sankey](https://github.com/d3/d3-sankey)** 0.12.3 — 87 mths ago: 2019-09-02 ⚠️
     - **[d3-scale](https://github.com/d3/d3-scale)** 4.0.2 — 62 mths ago: 2021-09-24 ⚠️ → latest: 4.0.3 — 1 mth ago: 2026-11-03 ❗
         - **[d3-array](https://github.com/d3/d3-array)** 3.2.4 — 42 mths ago: 2023-05-30 ⚠️ → latest: 3.2.5 — 1 mth ago: 2026-11-03 ❗
-        - **[d3-format](https://github.com/d3/d3-format)** 3.1.2 — 10 mths ago: 2026-01-14 ⚠️ → latest: 3.1.3 — 1 mth ago: 2026-11-03 ❗
+        - **[d3-format](https://github.com/d3/d3-format)** 3.1.2 — 11 mths ago: 2026-01-14 ⚠️ → latest: 3.1.3 — 1 mth ago: 2026-11-03 ❗
         - **[d3-interpolate](https://github.com/d3/d3-interpolate)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
     - **[d3-shape](https://github.com/d3/d3-shape)** 3.2.1 — 1 mth ago: 2026-11-03
-- **[@unovis/ts](https://github.com/f5/unovis)** 1.8.1 — this month: 2026-11-10
+- **[@unovis/ts](https://github.com/f5/unovis)** 1.9.0 — this month: 2026-12-18
     - **[d3-array](https://github.com/d3/d3-array)** 3.2.4 — 42 mths ago: 2023-05-30 ⚠️ → latest: 3.2.5 — 1 mth ago: 2026-11-03 ❗
     - **[d3-chord](https://github.com/d3/d3-chord)** 3.0.2 — 1 mth ago: 2026-11-03
         - **[d3-path](https://github.com/d3/d3-path)** 3.1.1 — 1 mth ago: 2026-11-03
@@ -193,7 +193,7 @@ The dependency tree below shows how each package in the table above is reached �
         - **[d3-selection](https://github.com/d3/d3-selection)** 3.0.1 — 1 mth ago: 2026-11-03
         - **[d3-timer](https://github.com/d3/d3-timer)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
     - **[d3-zoom](https://github.com/d3/d3-zoom)** 3.0.1 — 1 mth ago: 2026-11-03
-    - **[stylis](https://github.com/thysultan/stylis.js)** 4.2.0 — 43 mths ago: 2023-05-05 ⚠️ → latest: 4.4.0 — 7 mths ago: 2026-04-19 ⚠️ ❗
+    - **[stylis](https://github.com/thysultan/stylis.js)** 4.2.0 — 43 mths ago: 2023-05-05 ⚠️ → latest: 4.4.0 — 8 mths ago: 2026-04-19 ⚠️ ❗
     - **[throttle-debounce](https://github.com/niksy/throttle-debounce)** 5.0.2 — 29 mths ago: 2024-06-24 ⚠️
 - **[d3-drag](https://github.com/d3/d3-drag)** 3.0.1 — 1 mth ago: 2026-11-03
     - **[d3-dispatch](https://github.com/d3/d3-dispatch)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
@@ -208,7 +208,7 @@ The dependency tree below shows how each package in the table above is reached �
     - **[d3-shape](https://github.com/d3/d3-shape)** 3.2.1 — 1 mth ago: 2026-11-03
 - **[d3-scale](https://github.com/d3/d3-scale)** 4.0.3 — 1 mth ago: 2026-11-03
     - **[d3-array](https://github.com/d3/d3-array)** 3.2.4 — 42 mths ago: 2023-05-30 ⚠️ → latest: 3.2.5 — 1 mth ago: 2026-11-03 ❗
-    - **[d3-format](https://github.com/d3/d3-format)** 3.1.2 — 10 mths ago: 2026-01-14 ⚠️ → latest: 3.1.3 — 1 mth ago: 2026-11-03 ❗
+    - **[d3-format](https://github.com/d3/d3-format)** 3.1.2 — 11 mths ago: 2026-01-14 ⚠️ → latest: 3.1.3 — 1 mth ago: 2026-11-03 ❗
     - **[d3-interpolate](https://github.com/d3/d3-interpolate)** 3.0.1 — 66 mths ago: 2021-06-05 ⚠️ → latest: 3.0.2 — 1 mth ago: 2026-11-03 ❗
 - **[d3-selection](https://github.com/d3/d3-selection)** 3.0.1 — 1 mth ago: 2026-11-03
 - **[d3-shape](https://github.com/d3/d3-shape)** 3.2.1 — 1 mth ago: 2026-11-03
@@ -232,71 +232,71 @@ _Note: Sonda's Vite reports currently exclude CSS files, since Vite does not gen
 
 | Chunk/Module/File                                                                | Composition                                                                                    |
 | :------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------- |
-| **All 14 files**                                                                 | 420.6&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;124.2&nbsp;kB                                              |
-| **dist/tanStackCharts-BGzhr6xk.js**                                              | 125.3&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;36.7&nbsp;kB&nbsp;·&nbsp;29.8%&nbsp;of&nbsp;the&nbsp;build |
-| &nbsp;&nbsp;&nbsp;&nbsp;@tanstack/charts → dist/scene.js + 41 more               | `██████████████████░░`&nbsp;90.1%&nbsp;·&nbsp;112.9&nbsp;kB                                    |
+| **All 14 files**                                                                 | 421.4&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;123.9&nbsp;kB                                              |
+| **dist/tanStackCharts-DUTLfuyF.js**                                              | 124.8&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;36.6&nbsp;kB&nbsp;·&nbsp;29.6%&nbsp;of&nbsp;the&nbsp;build |
+| &nbsp;&nbsp;&nbsp;&nbsp;@tanstack/charts → dist/scene.js + 41 more               | `██████████████████░░`&nbsp;90.1%&nbsp;·&nbsp;112.5&nbsp;kB                                    |
 | &nbsp;&nbsp;&nbsp;&nbsp;d3-scale → src/band.js + 2 more                          | `░░░░░░░░░░░░░░░░░░░░`&nbsp;1.7%&nbsp;·&nbsp;2.1&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;src → tanStackCharts.ts                                  | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.6%&nbsp;·&nbsp;717&nbsp;B                                        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `██░░░░░░░░░░░░░░░░░░`&nbsp;7.7%&nbsp;·&nbsp;9.6&nbsp;kB                                       |
-| **dist/erdDiagram-DSOVKJJu.js**                                                  | 63.4&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;18.4&nbsp;kB&nbsp;·&nbsp;15.1%&nbsp;of&nbsp;the&nbsp;build  |
-| &nbsp;&nbsp;&nbsp;&nbsp;@dagrejs/dagre → dist/dagre.esm.js                       | `██████████████████░░`&nbsp;88.3%&nbsp;·&nbsp;56.0&nbsp;kB                                     |
-| &nbsp;&nbsp;&nbsp;&nbsp;src → erdDiagram.ts                                      | `█░░░░░░░░░░░░░░░░░░░`&nbsp;5.4%&nbsp;·&nbsp;3.4&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `█░░░░░░░░░░░░░░░░░░░`&nbsp;6.3%&nbsp;·&nbsp;4.0&nbsp;kB                                       |
-| **dist/chordDiagram-DptV_w37.js**                                                | 56.8&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;17.7&nbsp;kB&nbsp;·&nbsp;13.5%&nbsp;of&nbsp;the&nbsp;build  |
-| &nbsp;&nbsp;&nbsp;&nbsp;@unovis/ts → components/chord-diagram/index.js + 36 more | `██████████████░░░░░░`&nbsp;70.9%&nbsp;·&nbsp;40.3&nbsp;kB                                     |
-| &nbsp;&nbsp;&nbsp;&nbsp;stylis → src/Parser.js + 5 more                          | `██░░░░░░░░░░░░░░░░░░`&nbsp;8.4%&nbsp;·&nbsp;4.8&nbsp;kB                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;src → tanStackCharts.ts                                  | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.6%&nbsp;·&nbsp;714&nbsp;B                                        |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `██░░░░░░░░░░░░░░░░░░`&nbsp;7.6%&nbsp;·&nbsp;9.5&nbsp;kB                                       |
+| **dist/erdDiagram-AN-CiBvk.js**                                                  | 65.4&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;18.6&nbsp;kB&nbsp;·&nbsp;15.5%&nbsp;of&nbsp;the&nbsp;build  |
+| &nbsp;&nbsp;&nbsp;&nbsp;@dagrejs/dagre → dist/dagre.esm.js                       | `██████████████████░░`&nbsp;88.6%&nbsp;·&nbsp;57.9&nbsp;kB                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;src → erdDiagram.ts                                      | `█░░░░░░░░░░░░░░░░░░░`&nbsp;5.2%&nbsp;·&nbsp;3.4&nbsp;kB                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `█░░░░░░░░░░░░░░░░░░░`&nbsp;6.3%&nbsp;·&nbsp;4.1&nbsp;kB                                       |
+| **dist/chordDiagram-DyQEGEVi.js**                                                | 57.0&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;17.8&nbsp;kB&nbsp;·&nbsp;13.5%&nbsp;of&nbsp;the&nbsp;build  |
+| &nbsp;&nbsp;&nbsp;&nbsp;@unovis/ts → components/chord-diagram/index.js + 37 more | `██████████████░░░░░░`&nbsp;70.8%&nbsp;·&nbsp;40.4&nbsp;kB                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;stylis → src/Parser.js + 5 more                          | `██░░░░░░░░░░░░░░░░░░`&nbsp;8.3%&nbsp;·&nbsp;4.7&nbsp;kB                                       |
 | &nbsp;&nbsp;&nbsp;&nbsp;d3-chord → dist/d3-chord.mjs                             | `█░░░░░░░░░░░░░░░░░░░`&nbsp;4.2%&nbsp;·&nbsp;2.4&nbsp;kB                                       |
 | &nbsp;&nbsp;&nbsp;&nbsp;throttle-debounce → esm/index.js                         | `░░░░░░░░░░░░░░░░░░░░`&nbsp;1.2%&nbsp;·&nbsp;684&nbsp;B                                        |
 | &nbsp;&nbsp;&nbsp;&nbsp;d3-array → src/group.js + 1 more                         | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.8%&nbsp;·&nbsp;487&nbsp;B                                        |
 | &nbsp;&nbsp;&nbsp;&nbsp;src → chordDiagram.ts                                    | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.8%&nbsp;·&nbsp;487&nbsp;B                                        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `███░░░░░░░░░░░░░░░░░`&nbsp;13.6%&nbsp;·&nbsp;7.7&nbsp;kB                                      |
-| **dist/networkDiagram-WA5WWSbQ.js**                                              | 49.2&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;15.0&nbsp;kB&nbsp;·&nbsp;11.7%&nbsp;of&nbsp;the&nbsp;build  |
-| &nbsp;&nbsp;&nbsp;&nbsp;src → networkDiagram.ts                                  | `███████░░░░░░░░░░░░░`&nbsp;33.8%&nbsp;·&nbsp;16.6&nbsp;kB                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `███░░░░░░░░░░░░░░░░░`&nbsp;13.9%&nbsp;·&nbsp;7.9&nbsp;kB                                      |
+| **dist/networkDiagram-BSzrL8r\_.js**                                             | 49.1&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;14.9&nbsp;kB&nbsp;·&nbsp;11.6%&nbsp;of&nbsp;the&nbsp;build  |
+| &nbsp;&nbsp;&nbsp;&nbsp;src → networkDiagram.ts                                  | `███████░░░░░░░░░░░░░`&nbsp;33.7%&nbsp;·&nbsp;16.6&nbsp;kB                                     |
 | &nbsp;&nbsp;&nbsp;&nbsp;d3-zoom → dist/d3-zoom.mjs                               | `████░░░░░░░░░░░░░░░░`&nbsp;21.8%&nbsp;·&nbsp;10.7&nbsp;kB                                     |
 | &nbsp;&nbsp;&nbsp;&nbsp;d3-force → dist/d3-force.mjs                             | `███░░░░░░░░░░░░░░░░░`&nbsp;15.5%&nbsp;·&nbsp;7.6&nbsp;kB                                      |
 | &nbsp;&nbsp;&nbsp;&nbsp;d3-quadtree → src/add.js + 13 more                       | `██░░░░░░░░░░░░░░░░░░`&nbsp;12.5%&nbsp;·&nbsp;6.1&nbsp;kB                                      |
 | &nbsp;&nbsp;&nbsp;&nbsp;d3-drag → dist/d3-drag.mjs                               | `██░░░░░░░░░░░░░░░░░░`&nbsp;8.7%&nbsp;·&nbsp;4.3&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;d3-interpolate → src/zoom.js                             | `░░░░░░░░░░░░░░░░░░░░`&nbsp;2.0%&nbsp;·&nbsp;998&nbsp;B                                        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `█░░░░░░░░░░░░░░░░░░░`&nbsp;5.7%&nbsp;·&nbsp;2.8&nbsp;kB                                       |
-| **dist/d3-shape-bav2C1FL.js**                                                    | 36.9&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;7.9&nbsp;kB&nbsp;·&nbsp;8.8%&nbsp;of&nbsp;the&nbsp;build    |
-| &nbsp;&nbsp;&nbsp;&nbsp;d3-shape → dist/d3-shape.mjs                             | `█████████████████░░░`&nbsp;86.2%&nbsp;·&nbsp;31.8&nbsp;kB                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;d3-interpolate → src/zoom.js                             | `░░░░░░░░░░░░░░░░░░░░`&nbsp;2.0%&nbsp;·&nbsp;989&nbsp;B                                        |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `█░░░░░░░░░░░░░░░░░░░`&nbsp;5.8%&nbsp;·&nbsp;2.9&nbsp;kB                                       |
+| **dist/d3-shape-0i0aK219.js**                                                    | 36.9&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;7.9&nbsp;kB&nbsp;·&nbsp;8.8%&nbsp;of&nbsp;the&nbsp;build    |
+| &nbsp;&nbsp;&nbsp;&nbsp;d3-shape → dist/d3-shape.mjs                             | `█████████████████░░░`&nbsp;86.1%&nbsp;·&nbsp;31.8&nbsp;kB                                     |
 | &nbsp;&nbsp;&nbsp;&nbsp;d3-path → dist/d3-path.mjs                               | `██░░░░░░░░░░░░░░░░░░`&nbsp;8.1%&nbsp;·&nbsp;3.0&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `█░░░░░░░░░░░░░░░░░░░`&nbsp;5.8%&nbsp;·&nbsp;2.1&nbsp;kB                                       |
-| **dist/src-Db7np65V.js**                                                         | 21.1&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;6.1&nbsp;kB&nbsp;·&nbsp;5.0%&nbsp;of&nbsp;the&nbsp;build    |
-| &nbsp;&nbsp;&nbsp;&nbsp;d3-transition → src/transition/schedule.js + 26 more     | `████████████░░░░░░░░`&nbsp;60.8%&nbsp;·&nbsp;12.8&nbsp;kB                                     |
-| &nbsp;&nbsp;&nbsp;&nbsp;d3-interpolate → src/transform/index.js + 2 more         | `██░░░░░░░░░░░░░░░░░░`&nbsp;10.2%&nbsp;·&nbsp;2.2&nbsp;kB                                      |
-| &nbsp;&nbsp;&nbsp;&nbsp;d3-dispatch → src/dispatch.js                            | `██░░░░░░░░░░░░░░░░░░`&nbsp;8.5%&nbsp;·&nbsp;1.8&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;d3-timer → src/timer.js + 1 more                         | `██░░░░░░░░░░░░░░░░░░`&nbsp;7.8%&nbsp;·&nbsp;1.6&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;d3-ease → src/cubic.js                                   | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.4%&nbsp;·&nbsp;82&nbsp;B                                         |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `██░░░░░░░░░░░░░░░░░░`&nbsp;12.2%&nbsp;·&nbsp;2.6&nbsp;kB                                      |
-| **dist/d3-scale-CnketSyQ.js**                                                    | 18.2&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;5.9&nbsp;kB&nbsp;·&nbsp;4.3%&nbsp;of&nbsp;the&nbsp;build    |
-| &nbsp;&nbsp;&nbsp;&nbsp;d3-format → src/locale.js + 14 more                      | `███████░░░░░░░░░░░░░`&nbsp;32.8%&nbsp;·&nbsp;6.0&nbsp;kB                                      |
-| &nbsp;&nbsp;&nbsp;&nbsp;d3-scale → dist/d3-scale.mjs                             | `██████░░░░░░░░░░░░░░`&nbsp;31.2%&nbsp;·&nbsp;5.7&nbsp;kB                                      |
-| &nbsp;&nbsp;&nbsp;&nbsp;d3-array → src/ticks.js + 6 more                         | `███░░░░░░░░░░░░░░░░░`&nbsp;12.8%&nbsp;·&nbsp;2.3&nbsp;kB                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `█░░░░░░░░░░░░░░░░░░░`&nbsp;5.9%&nbsp;·&nbsp;2.2&nbsp;kB                                       |
+| **dist/src-DWlRCrGP.js**                                                         | 20.7&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;6.0&nbsp;kB&nbsp;·&nbsp;4.9%&nbsp;of&nbsp;the&nbsp;build    |
+| &nbsp;&nbsp;&nbsp;&nbsp;d3-transition → src/transition/schedule.js + 26 more     | `████████████░░░░░░░░`&nbsp;60.8%&nbsp;·&nbsp;12.6&nbsp;kB                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;d3-interpolate → src/transform/index.js + 2 more         | `██░░░░░░░░░░░░░░░░░░`&nbsp;10.4%&nbsp;·&nbsp;2.1&nbsp;kB                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;d3-dispatch → src/dispatch.js                            | `██░░░░░░░░░░░░░░░░░░`&nbsp;8.7%&nbsp;·&nbsp;1.8&nbsp;kB                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;d3-timer → src/timer.js + 1 more                         | `██░░░░░░░░░░░░░░░░░░`&nbsp;7.9%&nbsp;·&nbsp;1.6&nbsp;kB                                       |
+| &nbsp;&nbsp;&nbsp;&nbsp;d3-ease → src/cubic.js                                   | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.4%&nbsp;·&nbsp;79&nbsp;B                                         |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `██░░░░░░░░░░░░░░░░░░`&nbsp;11.8%&nbsp;·&nbsp;2.5&nbsp;kB                                      |
+| **dist/d3-scale-Co6zOOYk.js**                                                    | 18.0&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;5.9&nbsp;kB&nbsp;·&nbsp;4.3%&nbsp;of&nbsp;the&nbsp;build    |
+| &nbsp;&nbsp;&nbsp;&nbsp;d3-format → src/locale.js + 14 more                      | `███████░░░░░░░░░░░░░`&nbsp;32.9%&nbsp;·&nbsp;5.9&nbsp;kB                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;d3-scale → dist/d3-scale.mjs                             | `██████░░░░░░░░░░░░░░`&nbsp;31.2%&nbsp;·&nbsp;5.6&nbsp;kB                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;d3-array → src/ticks.js + 6 more                         | `███░░░░░░░░░░░░░░░░░`&nbsp;12.9%&nbsp;·&nbsp;2.3&nbsp;kB                                      |
 | &nbsp;&nbsp;&nbsp;&nbsp;d3-interpolate → src/value.js + 5 more                   | `█░░░░░░░░░░░░░░░░░░░`&nbsp;7.2%&nbsp;·&nbsp;1.3&nbsp;kB                                       |
-| &nbsp;&nbsp;&nbsp;&nbsp;internmap → src/index.js                                 | `█░░░░░░░░░░░░░░░░░░░`&nbsp;4.1%&nbsp;·&nbsp;768&nbsp;B                                        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `██░░░░░░░░░░░░░░░░░░`&nbsp;11.8%&nbsp;·&nbsp;2.1&nbsp;kB                                      |
-| **dist/d3-selection-CL8c_tE2.js**                                                | 15.7&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;4.5&nbsp;kB&nbsp;·&nbsp;3.7%&nbsp;of&nbsp;the&nbsp;build    |
-| &nbsp;&nbsp;&nbsp;&nbsp;d3-selection → dist/d3-selection.mjs                     | `███████████████████░`&nbsp;96.0%&nbsp;·&nbsp;15.0&nbsp;kB                                     |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `█░░░░░░░░░░░░░░░░░░░`&nbsp;4.0%&nbsp;·&nbsp;643&nbsp;B                                        |
-| **dist/sankeyDiagram-CjKkwTzF.js**                                               | 10.5&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;3.3&nbsp;kB&nbsp;·&nbsp;2.5%&nbsp;of&nbsp;the&nbsp;build    |
-| &nbsp;&nbsp;&nbsp;&nbsp;d3-sankey → src/sankey.js + 3 more                       | `████████████░░░░░░░░`&nbsp;58.1%&nbsp;·&nbsp;6.1&nbsp;kB                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;internmap → src/index.js                                 | `█░░░░░░░░░░░░░░░░░░░`&nbsp;4.2%&nbsp;·&nbsp;768&nbsp;B                                        |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `██░░░░░░░░░░░░░░░░░░`&nbsp;11.7%&nbsp;·&nbsp;2.1&nbsp;kB                                      |
+| **dist/d3-selection-CeAbYHjt.js**                                                | 15.6&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;4.3&nbsp;kB&nbsp;·&nbsp;3.7%&nbsp;of&nbsp;the&nbsp;build    |
+| &nbsp;&nbsp;&nbsp;&nbsp;d3-selection → dist/d3-selection.mjs                     | `███████████████████░`&nbsp;94.8%&nbsp;·&nbsp;14.8&nbsp;kB                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `█░░░░░░░░░░░░░░░░░░░`&nbsp;5.2%&nbsp;·&nbsp;822&nbsp;B                                        |
+| **dist/sankeyDiagram-D9oPOA-h.js**                                               | 10.4&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;3.3&nbsp;kB&nbsp;·&nbsp;2.5%&nbsp;of&nbsp;the&nbsp;build    |
+| &nbsp;&nbsp;&nbsp;&nbsp;d3-sankey → src/sankey.js + 3 more                       | `████████████░░░░░░░░`&nbsp;58.0%&nbsp;·&nbsp;6.1&nbsp;kB                                      |
 | &nbsp;&nbsp;&nbsp;&nbsp;src → sankeyDiagram.ts                                   | `██████░░░░░░░░░░░░░░`&nbsp;28.5%&nbsp;·&nbsp;3.0&nbsp;kB                                      |
 | &nbsp;&nbsp;&nbsp;&nbsp;d3-array → src/min.js + 1 more                           | `█░░░░░░░░░░░░░░░░░░░`&nbsp;3.8%&nbsp;·&nbsp;406&nbsp;B                                        |
 | &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `██░░░░░░░░░░░░░░░░░░`&nbsp;9.6%&nbsp;·&nbsp;1.0&nbsp;kB                                       |
-| **dist/string-jT3FAtAv.js**                                                      | 10.4&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;3.8&nbsp;kB&nbsp;·&nbsp;2.5%&nbsp;of&nbsp;the&nbsp;build    |
-| &nbsp;&nbsp;&nbsp;&nbsp;d3-color → src/color.js + 1 more                         | `████████████████░░░░`&nbsp;79.4%&nbsp;·&nbsp;8.3&nbsp;kB                                      |
-| &nbsp;&nbsp;&nbsp;&nbsp;d3-interpolate → src/string.js + 4 more                  | `███░░░░░░░░░░░░░░░░░`&nbsp;14.4%&nbsp;·&nbsp;1.5&nbsp;kB                                      |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `█░░░░░░░░░░░░░░░░░░░`&nbsp;6.2%&nbsp;·&nbsp;660&nbsp;B                                        |
-| **dist/d3-hierarchy-Dtx4jD78.js**                                                | 8.2&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;2.8&nbsp;kB&nbsp;·&nbsp;2.0%&nbsp;of&nbsp;the&nbsp;build     |
-| &nbsp;&nbsp;&nbsp;&nbsp;d3-hierarchy → dist/d3-hierarchy.mjs                     | `███████████████████░`&nbsp;95.0%&nbsp;·&nbsp;7.8&nbsp;kB                                      |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `█░░░░░░░░░░░░░░░░░░░`&nbsp;5.0%&nbsp;·&nbsp;420&nbsp;B                                        |
-| **dist/treeDiagram-BwOlQt2h.js**                                                 | 2.2&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;1.0&nbsp;kB&nbsp;·&nbsp;0.5%&nbsp;of&nbsp;the&nbsp;build     |
+| **dist/string-DSC2VHVT.js**                                                      | 10.4&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;3.8&nbsp;kB&nbsp;·&nbsp;2.5%&nbsp;of&nbsp;the&nbsp;build    |
+| &nbsp;&nbsp;&nbsp;&nbsp;d3-color → src/color.js + 1 more                         | `████████████████░░░░`&nbsp;79.6%&nbsp;·&nbsp;8.3&nbsp;kB                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;d3-interpolate → src/string.js + 4 more                  | `███░░░░░░░░░░░░░░░░░`&nbsp;14.3%&nbsp;·&nbsp;1.5&nbsp;kB                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `█░░░░░░░░░░░░░░░░░░░`&nbsp;6.1%&nbsp;·&nbsp;644&nbsp;B                                        |
+| **dist/d3-hierarchy-D_Y8Psjo.js**                                                | 8.2&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;2.8&nbsp;kB&nbsp;·&nbsp;1.9%&nbsp;of&nbsp;the&nbsp;build     |
+| &nbsp;&nbsp;&nbsp;&nbsp;d3-hierarchy → dist/d3-hierarchy.mjs                     | `███████████████████░`&nbsp;94.3%&nbsp;·&nbsp;7.7&nbsp;kB                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `█░░░░░░░░░░░░░░░░░░░`&nbsp;5.7%&nbsp;·&nbsp;479&nbsp;B                                        |
+| **dist/treeDiagram-C4g_BQzz.js**                                                 | 2.2&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;1.0&nbsp;kB&nbsp;·&nbsp;0.5%&nbsp;of&nbsp;the&nbsp;build     |
 | &nbsp;&nbsp;&nbsp;&nbsp;src → treeDiagram.ts                                     | `█████████████████░░░`&nbsp;87.2%&nbsp;·&nbsp;1.9&nbsp;kB                                      |
 | &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `███░░░░░░░░░░░░░░░░░`&nbsp;12.8%&nbsp;·&nbsp;290&nbsp;B                                       |
-| **dist/dpuse-tool-d3-visualiser.es.js**                                          | 1.6&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;462&nbsp;B&nbsp;·&nbsp;0.4%&nbsp;of&nbsp;the&nbsp;build      |
-| &nbsp;&nbsp;&nbsp;&nbsp;src → index.ts                                           | `██████████████████░░`&nbsp;87.9%&nbsp;·&nbsp;1.4&nbsp;kB                                      |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `██░░░░░░░░░░░░░░░░░░`&nbsp;12.1%&nbsp;·&nbsp;200&nbsp;B                                       |
+| **dist/dpuse-tool-d3-visualiser.es.js**                                          | 1.6&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;449&nbsp;B&nbsp;·&nbsp;0.4%&nbsp;of&nbsp;the&nbsp;build      |
+| &nbsp;&nbsp;&nbsp;&nbsp;src → index.ts                                           | `██████████████████░░`&nbsp;88.8%&nbsp;·&nbsp;1.4&nbsp;kB                                      |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)                      | `██░░░░░░░░░░░░░░░░░░`&nbsp;11.2%&nbsp;·&nbsp;184&nbsp;B                                       |
 | **dist/palette-D5DTPmuA.js**                                                     | 1.2&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;567&nbsp;B&nbsp;·&nbsp;0.3%&nbsp;of&nbsp;the&nbsp;build      |
 | &nbsp;&nbsp;&nbsp;&nbsp;src → palette.ts                                         | `█████████████░░░░░░░`&nbsp;64.2%&nbsp;·&nbsp;774&nbsp;B                                       |
 | &nbsp;&nbsp;&nbsp;&nbsp;d3-array → src/max.js                                    | `████░░░░░░░░░░░░░░░░`&nbsp;20.0%&nbsp;·&nbsp;241&nbsp;B                                       |
@@ -345,7 +345,7 @@ This section is updated each time `npm run document` is run. Settings come from 
 | :------------------ | :----- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Vulnerability audit | ✅ On  | [npm audit](https://docs.npmjs.com/cli/commands/npm-audit) fails when a shipped dependency has any known vulnerability, or a development dependency has a high or critical one. Part of the [CI workflow](https://github.com/dpuse/dpuse-tool-d3-visualiser/actions/workflows/ci.yml) on every push and pull request to `main`. |
 | Supply chain risk   | ✅ On  | [Socket.dev](https://socket.dev) flags malicious packages, typosquatting and suspicious behaviour that may not yet have a CVE.                                                                                                                                                                                                  |
-| Security alerts     | ✅ On  | [GitHub Dependabot](https://docs.github.com/en/code-security/dependabot) alerts when a dependency has a known vulnerability, using the GitHub Advisory Database.                                                                                                                                                                |
+| Security alerts     | ❌ Off | [GitHub Dependabot](https://docs.github.com/en/code-security/dependabot) alerts when a dependency has a known vulnerability, using the GitHub Advisory Database.                                                                                                                                                                |
 | Dependency updates  | ❌ Off | [GitHub Dependabot](https://docs.github.com/en/code-security/dependabot) can open pull requests for new and vulnerable dependency versions. Dependencies are updated by hand with `npm run check` instead.                                                                                                                      |
 
 ### OpenSSF 🚧
