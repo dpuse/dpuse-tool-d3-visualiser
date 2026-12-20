@@ -3,26 +3,13 @@ import { linkHorizontal } from 'd3-shape';
 import { select } from 'd3-selection';
 import { hierarchy, type HierarchyPointLink, type HierarchyPointNode, tree } from 'd3-hierarchy';
 
+// ── DPUse Framework
+import type { TreeDiagramNode, TreeDiagramNodeRoleId, TreeDiagramOptions } from '@dpuse/dpuse-shared';
+
 // ── Types ────────────────────────────────────────────────────────────────────────────────────────────────────────────
 
-export type TreeDiagramNodeRoleId = 'branch' | 'leaf' | 'root';
-
-export interface TreeDiagramNode {
-    children?: TreeDiagramNode[];
-    id: string;
-    label: string;
-}
-
-export interface TreeDiagramOptions {
-    levelGap?: number;
-    nodeColors?: Record<TreeDiagramNodeRoleId, { fill: string; stroke: string }>;
-    nodeHeight?: number;
-    nodeWidth?: number;
-    padding?: number;
-    siblingGap?: number;
-}
-
 export interface TreeDiagramHandle {
+    destroy: () => void;
     resize: () => void;
     svg: SVGSVGElement;
 }
@@ -130,6 +117,9 @@ export function renderTreeDiagram(data: TreeDiagramNode, renderTo: HTMLElement, 
     let svg = draw();
 
     return {
+        destroy: () => {
+            svg.remove();
+        },
         resize: () => {
             svg = draw();
         },

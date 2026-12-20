@@ -1,5 +1,5 @@
 {
-  "version": "1.0.150",
+  "version": "1.0.151",
   "name": "@dpuse/dpuse-tool-d3-visualiser",
   "dependencies": {
     "@dagrejs/dagre": {
@@ -137,7 +137,7 @@
           }
         },
         "@dpuse/dpuse-shared": {
-          "version": "1.0.282"
+          "version": "1.0.284"
         },
         "npm-check-updates": {
           "version": "23.1.1",
@@ -213,8 +213,8 @@
       }
     },
     "@dpuse/dpuse-shared": {
-      "version": "1.0.282",
-      "resolved": "https://registry.npmjs.org/@dpuse/dpuse-shared/-/dpuse-shared-1.0.282.tgz",
+      "version": "1.0.284",
+      "resolved": "https://registry.npmjs.org/@dpuse/dpuse-shared/-/dpuse-shared-1.0.284.tgz",
       "overridden": false,
       "dependencies": {
         "file-type": {

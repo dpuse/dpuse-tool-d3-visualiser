@@ -3,8 +3,10 @@
 // ── External Dependencies & Registrations
 import { describe, expect, it } from 'vitest';
 
+// ── DPUse Framework
+import type { BarChartData } from '@dpuse/dpuse-shared';
+
 // ── Local
-import type { BarChartData } from '@/index';
 import { Tool as D3Tool } from '@/index';
 
 // ── Data ─────────────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -19,12 +21,12 @@ const data: BarChartData = {
 
 // ── Tests ────────────────────────────────────────────────────────────────────────────────────────────────────────────
 
-describe('D3Tool.renderTanStackCharts', () => {
+describe('D3Tool.renderBarChart', () => {
     it('renders an SVG with one bar per category/series combination', async () => {
         const renderTo = document.createElement('div');
         document.body.append(renderTo);
 
-        const view = await new D3Tool().renderTanStackCharts(data, renderTo);
+        const view = await new D3Tool().renderBarChart(data, renderTo);
 
         expect(view.vendorId).toBe('tanstack-charts');
         expect(view.svg.tagName.toLowerCase()).toBe('svg');
@@ -37,7 +39,7 @@ describe('D3Tool.renderTanStackCharts', () => {
         const renderTo = document.createElement('div');
         let isCalled = false;
 
-        await new D3Tool().renderTanStackCharts(data, renderTo, () => {
+        await new D3Tool().renderBarChart(data, renderTo, undefined, () => {
             isCalled = true;
         });
 
@@ -46,7 +48,7 @@ describe('D3Tool.renderTanStackCharts', () => {
 
     it('resize() and destroy() run without throwing', async () => {
         const renderTo = document.createElement('div');
-        const view = await new D3Tool().renderTanStackCharts(data, renderTo);
+        const view = await new D3Tool().renderBarChart(data, renderTo);
 
         expect(() => {
             view.resize();

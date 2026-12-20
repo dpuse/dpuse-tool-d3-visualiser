@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "0.14.0",
-    "generatedAt": "2026-12-19T16:44:10.090Z",
+    "generatedAt": "2026-12-20T12:10:03.947Z",
     "integration": "vite",
     "sources": false,
     "gzip": true,
@@ -21,7 +21,7 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 184,
+      "uncompressed": 196,
       "gzip": 44,
       "brotli": 0,
       "parent": "dist/dpuse-tool-d3-visualiser.es.js"
@@ -31,10 +31,10 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 8085,
+      "uncompressed": 8092,
       "gzip": 1471,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "chunk",
@@ -81,10 +81,10 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 4191,
+      "uncompressed": 4198,
       "gzip": 216,
       "brotli": 0,
-      "parent": "dist/erdDiagram-AN-CiBvk.js"
+      "parent": "dist/erdDiagram-C7opozAE.js"
     },
     {
       "kind": "chunk",
@@ -111,10 +111,10 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 1030,
-      "gzip": 227,
+      "uncompressed": 1037,
+      "gzip": 228,
       "brotli": 0,
-      "parent": "dist/sankeyDiagram-D9oPOA-h.js"
+      "parent": "dist/sankeyDiagram-KzASX1lV.js"
     },
     {
       "kind": "chunk",
@@ -151,17 +151,17 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 290,
+      "uncompressed": 297,
       "gzip": 165,
       "brotli": 0,
-      "parent": "dist/treeDiagram-C4g_BQzz.js"
+      "parent": "dist/treeDiagram-DYKTiQdx.js"
     },
     {
       "kind": "asset",
-      "name": "dist/chordDiagram-DyQEGEVi.js",
+      "name": "dist/chordDiagram-DpnyH1E4.js",
       "type": "script",
-      "uncompressed": 58346,
-      "gzip": 18178,
+      "uncompressed": 58386,
+      "gzip": 18189,
       "brotli": 0
     },
     {
@@ -200,16 +200,16 @@
       "kind": "asset",
       "name": "dist/dpuse-tool-d3-visualiser.es.js",
       "type": "script",
-      "uncompressed": 1640,
-      "gzip": 449,
+      "uncompressed": 1729,
+      "gzip": 432,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/erdDiagram-AN-CiBvk.js",
+      "name": "dist/erdDiagram-C7opozAE.js",
       "type": "script",
-      "uncompressed": 66943,
-      "gzip": 19040,
+      "uncompressed": 66982,
+      "gzip": 19052,
       "brotli": 0
     },
     {
@@ -230,10 +230,10 @@
     },
     {
       "kind": "asset",
-      "name": "dist/sankeyDiagram-D9oPOA-h.js",
+      "name": "dist/sankeyDiagram-KzASX1lV.js",
       "type": "script",
-      "uncompressed": 10694,
-      "gzip": 3427,
+      "uncompressed": 10745,
+      "gzip": 3441,
       "brotli": 0
     },
     {
@@ -262,10 +262,10 @@
     },
     {
       "kind": "asset",
-      "name": "dist/treeDiagram-C4g_BQzz.js",
+      "name": "dist/treeDiagram-DYKTiQdx.js",
       "type": "script",
-      "uncompressed": 2259,
-      "gzip": 1068,
+      "uncompressed": 2298,
+      "gzip": 1081,
       "brotli": 0
     },
     {
@@ -283,7 +283,7 @@
       "uncompressed": 59285,
       "gzip": 17374,
       "brotli": 0,
-      "parent": "dist/erdDiagram-AN-CiBvk.js"
+      "parent": "dist/erdDiagram-C7opozAE.js"
     },
     {
       "kind": "filesystem",
@@ -2136,7 +2136,7 @@
       "uncompressed": 403,
       "gzip": 198,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -2153,7 +2153,7 @@
       "uncompressed": 5523,
       "gzip": 1415,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -2170,7 +2170,7 @@
       "uncompressed": 2043,
       "gzip": 610,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -2187,7 +2187,7 @@
       "uncompressed": 1846,
       "gzip": 624,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -2204,7 +2204,7 @@
       "uncompressed": 1072,
       "gzip": 392,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -2221,7 +2221,7 @@
       "uncompressed": 747,
       "gzip": 297,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -2238,7 +2238,7 @@
       "uncompressed": 189,
       "gzip": 85,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -2255,7 +2255,7 @@
       "uncompressed": 97,
       "gzip": 76,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3371,7 +3371,7 @@
       "uncompressed": 58,
       "gzip": 55,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3388,7 +3388,7 @@
       "uncompressed": 3077,
       "gzip": 854,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3419,7 +3419,7 @@
       "uncompressed": 52,
       "gzip": 52,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3436,7 +3436,7 @@
       "uncompressed": 2500,
       "gzip": 723,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3460,7 +3460,7 @@
       "uncompressed": 237,
       "gzip": 115,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3477,7 +3477,7 @@
       "uncompressed": 3937,
       "gzip": 954,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3494,7 +3494,7 @@
       "uncompressed": 8,
       "gzip": 21,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3525,7 +3525,7 @@
       "uncompressed": 116,
       "gzip": 74,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3542,7 +3542,7 @@
       "uncompressed": 3250,
       "gzip": 861,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3594,7 +3594,7 @@
       "uncompressed": 441,
       "gzip": 211,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3611,7 +3611,7 @@
       "uncompressed": 141,
       "gzip": 103,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3628,7 +3628,7 @@
       "uncompressed": 1414,
       "gzip": 560,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3652,7 +3652,7 @@
       "uncompressed": 1005,
       "gzip": 385,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3669,7 +3669,7 @@
       "uncompressed": 2118,
       "gzip": 710,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3707,7 +3707,7 @@
       "uncompressed": 308,
       "gzip": 157,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3724,7 +3724,7 @@
       "uncompressed": 280,
       "gzip": 134,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3839,7 +3839,7 @@
       "uncompressed": 102,
       "gzip": 82,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3863,7 +3863,7 @@
       "uncompressed": 143,
       "gzip": 103,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3880,7 +3880,7 @@
       "uncompressed": 704,
       "gzip": 313,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3911,7 +3911,7 @@
       "uncompressed": 140,
       "gzip": 98,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3928,7 +3928,7 @@
       "uncompressed": 1620,
       "gzip": 495,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3966,7 +3966,7 @@
       "uncompressed": 230,
       "gzip": 126,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -3983,7 +3983,7 @@
       "uncompressed": 2362,
       "gzip": 730,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -4007,7 +4007,7 @@
       "uncompressed": 600,
       "gzip": 276,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -4024,7 +4024,7 @@
       "uncompressed": 134,
       "gzip": 100,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -4041,7 +4041,7 @@
       "uncompressed": 171,
       "gzip": 112,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -4079,7 +4079,7 @@
       "uncompressed": 1329,
       "gzip": 540,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -4103,7 +4103,7 @@
       "uncompressed": 983,
       "gzip": 357,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -4120,7 +4120,7 @@
       "uncompressed": 98,
       "gzip": 60,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -4137,7 +4137,7 @@
       "uncompressed": 1847,
       "gzip": 564,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -4341,7 +4341,7 @@
       "uncompressed": 458,
       "gzip": 202,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -4365,7 +4365,7 @@
       "uncompressed": 29,
       "gzip": 37,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -4460,9 +4460,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 241,
-      "gzip": 137,
+      "gzip": 136,
       "brotli": 0,
-      "parent": "dist/sankeyDiagram-D9oPOA-h.js"
+      "parent": "dist/sankeyDiagram-KzASX1lV.js"
     },
     {
       "kind": "filesystem",
@@ -4618,7 +4618,7 @@
       "uncompressed": 165,
       "gzip": 115,
       "brotli": 0,
-      "parent": "dist/sankeyDiagram-D9oPOA-h.js"
+      "parent": "dist/sankeyDiagram-KzASX1lV.js"
     },
     {
       "kind": "filesystem",
@@ -4750,7 +4750,7 @@
       "uncompressed": 2422,
       "gzip": 597,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -7023,7 +7023,7 @@
       "uncompressed": 68,
       "gzip": 78,
       "brotli": 0,
-      "parent": "dist/sankeyDiagram-D9oPOA-h.js"
+      "parent": "dist/sankeyDiagram-KzASX1lV.js"
     },
     {
       "kind": "filesystem",
@@ -7040,7 +7040,7 @@
       "uncompressed": 51,
       "gzip": 51,
       "brotli": 0,
-      "parent": "dist/sankeyDiagram-D9oPOA-h.js"
+      "parent": "dist/sankeyDiagram-KzASX1lV.js"
     },
     {
       "kind": "filesystem",
@@ -7062,9 +7062,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 5971,
-      "gzip": 1590,
+      "gzip": 1589,
       "brotli": 0,
-      "parent": "dist/sankeyDiagram-D9oPOA-h.js"
+      "parent": "dist/sankeyDiagram-KzASX1lV.js"
     },
     {
       "kind": "filesystem",
@@ -7081,7 +7081,7 @@
       "uncompressed": 117,
       "gzip": 90,
       "brotli": 0,
-      "parent": "dist/sankeyDiagram-D9oPOA-h.js"
+      "parent": "dist/sankeyDiagram-KzASX1lV.js"
     },
     {
       "kind": "filesystem",
@@ -9790,7 +9790,7 @@
       "uncompressed": 89,
       "gzip": 66,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -9807,7 +9807,7 @@
       "uncompressed": 139,
       "gzip": 91,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -9824,7 +9824,7 @@
       "uncompressed": 2200,
       "gzip": 739,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -9848,7 +9848,7 @@
       "uncompressed": 450,
       "gzip": 193,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -9863,9 +9863,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1598,
-      "gzip": 506,
+      "gzip": 507,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -9882,7 +9882,7 @@
       "uncompressed": 380,
       "gzip": 138,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -11376,7 +11376,7 @@
       "uncompressed": 684,
       "gzip": 277,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
@@ -11474,49 +11474,49 @@
       "name": "src/chordDiagram.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1019
+      "uncompressed": 1067
     },
     {
       "kind": "chunk",
       "name": "src/chordDiagram.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 487,
-      "gzip": 241,
+      "uncompressed": 520,
+      "gzip": 249,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DyQEGEVi.js"
+      "parent": "dist/chordDiagram-DpnyH1E4.js"
     },
     {
       "kind": "filesystem",
       "name": "src/erdDiagram.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5461
+      "uncompressed": 5502
     },
     {
       "kind": "chunk",
       "name": "src/erdDiagram.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3467,
-      "gzip": 1450,
+      "uncompressed": 3499,
+      "gzip": 1462,
       "brotli": 0,
-      "parent": "dist/erdDiagram-AN-CiBvk.js"
+      "parent": "dist/erdDiagram-C7opozAE.js"
     },
     {
       "kind": "filesystem",
       "name": "src/index.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2115
+      "uncompressed": 2231
     },
     {
       "kind": "chunk",
       "name": "src/index.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1456,
-      "gzip": 405,
+      "uncompressed": 1533,
+      "gzip": 388,
       "brotli": 0,
       "parent": "dist/dpuse-tool-d3-visualiser.es.js"
     },
@@ -11559,17 +11559,17 @@
       "name": "src/sankeyDiagram.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4414
+      "uncompressed": 4476
     },
     {
       "kind": "chunk",
       "name": "src/sankeyDiagram.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3051,
-      "gzip": 1140,
+      "uncompressed": 3095,
+      "gzip": 1155,
       "brotli": 0,
-      "parent": "dist/sankeyDiagram-D9oPOA-h.js"
+      "parent": "dist/sankeyDiagram-KzASX1lV.js"
     },
     {
       "kind": "filesystem",
@@ -11593,17 +11593,17 @@
       "name": "src/treeDiagram.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3383
+      "uncompressed": 3424
     },
     {
       "kind": "chunk",
       "name": "src/treeDiagram.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1969,
-      "gzip": 903,
+      "uncompressed": 2001,
+      "gzip": 916,
       "brotli": 0,
-      "parent": "dist/treeDiagram-C4g_BQzz.js"
+      "parent": "dist/treeDiagram-DYKTiQdx.js"
     }
   ],
   "connections": [
@@ -11705,13 +11705,13 @@
     },
     {
       "kind": "entrypoint",
-      "source": "dist/chordDiagram-DyQEGEVi.js",
+      "source": "dist/chordDiagram-DpnyH1E4.js",
       "target": "src/chordDiagram.ts",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/erdDiagram-AN-CiBvk.js",
+      "source": "dist/erdDiagram-C7opozAE.js",
       "target": "src/erdDiagram.ts",
       "original": null
     },
@@ -11723,7 +11723,7 @@
     },
     {
       "kind": "entrypoint",
-      "source": "dist/sankeyDiagram-D9oPOA-h.js",
+      "source": "dist/sankeyDiagram-KzASX1lV.js",
       "target": "src/sankeyDiagram.ts",
       "original": null
     },
@@ -11735,7 +11735,7 @@
     },
     {
       "kind": "entrypoint",
-      "source": "dist/treeDiagram-C4g_BQzz.js",
+      "source": "dist/treeDiagram-DYKTiQdx.js",
       "target": "src/treeDiagram.ts",
       "original": null
     }

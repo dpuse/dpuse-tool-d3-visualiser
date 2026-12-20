@@ -3,44 +3,13 @@ import * as dagre from '@dagrejs/dagre';
 import { select } from 'd3-selection';
 import type { EdgeLabel, GraphLabel, NodeLabel } from '@dagrejs/dagre';
 
+// ── DPUse Framework
+import type { ErdDiagramData, ErdDiagramNodeStyle, ErdDiagramNodeTypeId, ErdDiagramOptions } from '@dpuse/dpuse-shared';
+
 // ── Types ────────────────────────────────────────────────────────────────────────────────────────────────────────────
 
-export type ErdDiagramNodeTypeId = 'external' | 'local' | 'optional';
-
-export interface ErdDiagramNode {
-    id: string;
-    label: string;
-    typeId: ErdDiagramNodeTypeId;
-}
-
-export interface ErdDiagramEdge {
-    source: string;
-    target: string;
-}
-
-export interface ErdDiagramData {
-    edges: ErdDiagramEdge[];
-    nodes: ErdDiagramNode[];
-}
-
-export interface ErdDiagramNodeStyle {
-    fill: string;
-    stroke: string;
-    strokeDasharray?: string;
-}
-
-export interface ErdDiagramOptions {
-    cornerRadius?: number;
-    edgeColor?: string;
-    nodeColors?: Record<ErdDiagramNodeTypeId, ErdDiagramNodeStyle>;
-    nodeHeight?: number;
-    nodeWidth?: number;
-    orderConstraints?: { left: string; right: string }[];
-    padding?: number;
-    selfEdgeSize?: number;
-}
-
 export interface ErdDiagramHandle {
+    destroy: () => void;
     resize: () => void;
     svg: SVGSVGElement;
 }
@@ -170,6 +139,9 @@ export function renderErdDiagram(data: ErdDiagramData, renderTo: HTMLElement, op
     let svg = draw();
 
     return {
+        destroy: () => {
+            svg.remove();
+        },
         resize: () => {
             svg = draw();
         },

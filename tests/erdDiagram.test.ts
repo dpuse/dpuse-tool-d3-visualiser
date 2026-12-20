@@ -3,9 +3,11 @@
 // ── External Dependencies & Registrations
 import { describe, expect, it } from 'vitest';
 
+// ── DPUse Framework
+import type { ErdDiagramData } from '@dpuse/dpuse-shared';
+
 // ── Local
 import { Tool as D3Tool } from '@/index';
-import type { ErdDiagramData } from '@/index';
 
 // ── Data ─────────────────────────────────────────────────────────────────────────────────────────────────────────────
 
@@ -68,5 +70,15 @@ describe('D3Tool.renderErdDiagram', () => {
             view.resize();
         }).not.toThrow();
         expect(renderTo.querySelectorAll('svg')).toHaveLength(1);
+    });
+
+    it('destroy() leaves the container empty, after a resize too', async () => {
+        const renderTo = document.createElement('div');
+        const view = await new D3Tool().renderErdDiagram(data, renderTo);
+        view.resize();
+
+        view.destroy();
+
+        expect(renderTo.childElementCount).toBe(0);
     });
 });

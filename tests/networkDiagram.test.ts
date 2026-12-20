@@ -3,9 +3,11 @@
 // ── External Dependencies & Registrations
 import { describe, expect, it, vi } from 'vitest';
 
+// ── DPUse Framework
+import type { NetworkDiagramData } from '@dpuse/dpuse-shared';
+
 // ── Local
 import { Tool as D3Tool } from '@/index';
-import type { NetworkDiagramData } from '@/index';
 
 // ── Data ─────────────────────────────────────────────────────────────────────────────────────────────────────────────
 

@@ -2,34 +2,16 @@
 import { select } from 'd3-selection';
 import { sankey, type SankeyGraph, type SankeyLink as SankeyLinkExtra, sankeyLinkHorizontal, type SankeyNode as SankeyNodeExtra } from 'd3-sankey';
 
+// ── DPUse Framework
+import type { SankeyDiagramData, SankeyDiagramLink, SankeyDiagramNode, SankeyDiagramOptions } from '@dpuse/dpuse-shared';
+
 // ── Local
-import { categoricalColor, type ColorModeId, INK, SURFACE } from '@/palette';
+import { categoricalColor, INK, SURFACE } from '@/palette';
 
 // ── Types ────────────────────────────────────────────────────────────────────────────────────────────────────────────
 
-export interface SankeyDiagramNode {
-    id: string;
-    name: string;
-}
-
-export interface SankeyDiagramLink {
-    source: string;
-    target: string;
-    value: number;
-}
-
-export interface SankeyDiagramData {
-    links: SankeyDiagramLink[];
-    nodes: SankeyDiagramNode[];
-}
-
-export interface SankeyDiagramOptions {
-    colorModeId?: ColorModeId;
-    nodePadding?: number;
-    nodeWidth?: number;
-}
-
 export interface SankeyDiagramHandle {
+    destroy: () => void;
     resize: () => void;
     svg: SVGSVGElement;
 }
@@ -177,6 +159,10 @@ export function renderSankeyDiagram(data: SankeyDiagramData, renderTo: HTMLEleme
     let svg = draw();
 
     return {
+        destroy: () => {
+            svg.remove();
+            tooltip.remove();
+        },
         resize: () => {
             svg = draw();
         },

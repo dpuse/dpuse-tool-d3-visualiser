@@ -4,84 +4,11 @@ import { type D3ZoomEvent, zoom, zoomIdentity, zoomTransform } from 'd3-zoom';
 import { forceCenter, forceCollide, forceLink, forceManyBody, forceSimulation, type Simulation, type SimulationLinkDatum, type SimulationNodeDatum } from 'd3-force';
 import { select, type Selection } from 'd3-selection';
 
+// ── DPUse Framework
+import type { NetworkDiagramBadgeId, NetworkDiagramData, NetworkDiagramLabelPlacementId } from '@dpuse/dpuse-shared';
+import type { NetworkDiagramNode, NetworkDiagramOptions } from '@dpuse/dpuse-shared';
+
 // ── Types ────────────────────────────────────────────────────────────────────────────────────────────────────────────
-
-export interface NetworkDiagramNode {
-    id: string;
-    accessibleLabel?: string; // What screen readers call the node, in place of its label, such as 'Open Sales' for a node a click opens.
-    badge?: NetworkDiagramBadgeId; // A small disc on the node's upper right, in the action colours, that shows what a click does. It is part of the node, so a click on it is a click on the node.
-    discColor?: string; // The disc behind this node's icon, in place of the diagram's, to set one node apart, such as the top one. Any CSS colour. It dims a little under the pointer, and the selected colour still replaces it.
-    color?: string; // The node's colour, in place of its level's: its ring when it has an icon, or else the whole node. Any CSS colour.
-    icon?: string; // SVG markup drawn inside the node, on a plain disc ringed in its level's colour. Every icon and its disc are one size, whatever the level. It must declare 'xmlns', because it is shown as an image.
-    isAction?: boolean; // Draws the node as something to do, not a thing: a pale disc with a coloured ring, unlike any level, that never shows as selected.
-    isSelected?: boolean; // Draws the node as the selected one, when the caller keeps the selection ('selectsOnClick' is false).
-    label?: string; // Shown beside the node. Without one, the id is shown inside the node, unless the node has an icon or a symbol, which is then all it shows.
-    level?: number; // The node's depth in a hierarchy, from 0 at the top. Sets its size and colour. Without one, 1.
-    symbol?: string; // Drawn inside the node. '+' is drawn as a plus centred exactly. Any other is drawn as text, a character or two.
-    title?: string; // Shown as a tooltip, for a node whose symbol alone does not say what it is.
-}
-
-export interface NetworkDiagramLink {
-    source: string;
-    target: string;
-}
-
-export interface NetworkDiagramData {
-    links: NetworkDiagramLink[];
-    nodes: NetworkDiagramNode[];
-}
-
-export interface NetworkDiagramOptions {
-    actionNodeColors?: NetworkDiagramActionNodeColors; // Draws an action node in the colours of the page's own action buttons. Without them, a pale blue disc with a blue ring and symbol.
-    actionNodeSize?: number; // How wide every action node is drawn, ring included, in the diagram's own units, such as 40 to match a page's 40px buttons. Without one, 44.
-    chargeStrength?: number;
-    compactWidth?: number; // A container narrower than this has every label below its node, whatever 'labelPlacementId' says, because labels beside the nodes take more room sideways.
-    disablesNodeDrag?: boolean; // Stops the user dragging a node to a new place. A drag that starts on a node then pans the diagram, as one on the background does.
-    disablesPointerZoom?: boolean; // Stops the wheel, a trackpad and a pinch zooming the diagram, so the wheel scrolls the page past it. Dragging still pans, and 'zoomBy' and 'fitView' still zoom.
-    fitAlignmentId?: NetworkDiagramFitAlignmentId; // Without one, 'middle'.
-    fitsView?: boolean;
-    focusRingColor?: string; // The ring round the node that has keyboard focus. Any CSS colour. Without one, blue. // After an auto-layout or an update, zooms out and centres so that every node and label is in view.
-    growsActiveNodes?: boolean; // Draws the selected node, and the one under the pointer, a little larger. Without one, true. False keeps every node its own size, for a caller that shows both states by colour.
-    hoveredIconNodeColor?: string; // The disc behind the icon of the node under the pointer. Any CSS colour. Without one, the disc does not change.
-    iconNodeColor?: string; // The disc behind a node's icon. Any CSS colour, such as the page's background. Without one, white.
-    iconNodeSize?: number; // How wide every node with an icon is drawn, ring included, in the diagram's own units. Without one, 44.
-    labelHaloColor?: string; // Draws each label on an outline of this colour, so a label that lies over a link can still be read. Any CSS colour, such as the page's background.
-    labelPlacementId?: NetworkDiagramLabelPlacementId; // Without one, 'below'.
-    linkColor?: string; // The colour of the lines between nodes. Any CSS colour. Without one, a mid grey.
-    linkDistance?: number;
-    linkWidth?: number; // The width of the lines between nodes. Without one, 2.
-    maximumFitScale?: number; // How far a fitted diagram may be enlarged to fill its container. Without one, 1, so a small diagram is centred at full size.
-    maximumLabelLength?: number; // Cuts a line of a label longer than this many characters short and ends it with '…'. The whole label is then the node's tooltip, unless the node has a 'title'.
-    nodeBorderWidth?: number; // The width of the ring round every node. Without one, 2.
-    onBackgroundClick?: () => void; // A click on the diagram away from every node, such as to clear the caller's selection. The click that ends a pan is not one.
-    onNodeClick?: (node: NetworkDiagramNode) => void;
-    reservesLabelRoom?: boolean; // Lengthens the links round a node with many neighbours, so the neighbours and their labels all fit round it.
-    selectedRingColor?: string; // Draws a ring round the selected node, a little apart from it, and nothing else: the node keeps its own colours. Any CSS colour. Without one, a selected node shows in its own ring or disc.
-    selectedIconNodeColor?: string; // The disc behind the icon of the selected node, which then keeps its own ring. Any CSS colour. Without one, a selected node with an icon shows in its ring, as any other does.
-    selectsOnClick?: boolean; // A click marks its node as selected, and a second click clears it. Without one, true. False leaves the selection to the caller, who marks nodes with 'isSelected'.
-    transitionDuration?: number; // How long an update takes to move and fade, in milliseconds. Without one, 400. 0 changes at once.
-    wrapsLabels?: boolean; // Breaks a long label of several words onto two lines, so it takes less room sideways.
-}
-
-// The colours of an action node. Any CSS colours.
-export interface NetworkDiagramActionNodeColors {
-    border: string;
-    fill: string;
-    fillHovered?: string; // Without one, the fill does not change under the pointer.
-    symbol: string;
-}
-
-// The symbol a badge shows. 'arrowRight' is an arrow pointing right, as an outline icon set draws one.
-export type NetworkDiagramBadgeId = 'arrowRight';
-
-// Where a diagram sits when it is shorter than its container, after a fit or a zoom button: 'middle' centres it, and
-// 'top' keeps it near the top, near the page's headings, with a gap above it of 5% of the container's height. Either
-// way it is centred from side to side.
-export type NetworkDiagramFitAlignmentId = 'middle' | 'top';
-
-// 'below' centres every label under its node. 'outside' puts each label in the widest gap between its node's links, so
-// the labels of a star fan outwards rather than running into one another.
-export type NetworkDiagramLabelPlacementId = 'below' | 'outside';
 
 export interface NetworkDiagramHandle {
     destroy: () => void;
