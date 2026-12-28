@@ -1,6 +1,6 @@
 {
     "name": "@dpuse/dpuse-tool-d3-visualiser",
-    "version": "1.0.155",
+    "version": "1.0.156",
     "private": false,
     "description": "A TypeScript wrapper for D3, TanStack Charts, and Unovis that implements the Data Positioning chart-rendering interface, providing ERD (dagre), Sankey (d3-sankey), chord (Unovis), network (d3-force), tree (d3-hierarchy), and bar chart (TanStack Charts) renderers.",
     "license": "MIT",
@@ -47,7 +47,7 @@
     "allowScripts": {
         "fsevents@2.3.3": true,
         "esbuild@0.28.2": true,
-        "workerd@1.20261216.1": true
+        "workerd@1.20261217.1": true
     },
     "scripts": {
         "audit": "node -e \"import('@dpuse/dpuse-development').then(m => m.auditDependencies())\"",
@@ -62,8 +62,8 @@
     },
     "dependencies": {
         "@dagrejs/dagre": "^3.1.5",
-        "@dpuse/dpuse-shared": "^1.0.285",
-        "@tanstack/charts": "^1.5.1",
+        "@dpuse/dpuse-shared": "^1.0.303",
+        "@tanstack/charts": "^1.6.1",
         "@unovis/ts": "^1.9.0",
         "d3-drag": "^3.0.1",
         "d3-force": "^3.0.1",
@@ -75,7 +75,7 @@
         "d3-zoom": "^3.0.1"
     },
     "devDependencies": {
-        "@dpuse/dpuse-development": "^1.1.125",
+        "@dpuse/dpuse-development": "^1.1.134",
         "@dpuse/eslint-config-dpuse": "^1.1.112",
         "@types/d3-drag": "^3.0.7",
         "@types/d3-force": "^3.0.10",
@@ -93,10 +93,10 @@
         "prettier": "^3.10.3",
         "sonda": "^0.15.0",
         "typescript": "^6.0.3",
-        "vite": "^8.4.4",
+        "vite": "^8.4.6",
         "vite-plugin-dts": "^5.1.2",
         "vitest": "^5.1.2",
-        "wrangler": "^4.176.0"
+        "wrangler": "^4.177.0"
     },
     "overrides": {
         "d3-array": "^3.2.4",

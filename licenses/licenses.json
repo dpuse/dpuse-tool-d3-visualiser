@@ -6,11 +6,11 @@
         "path": "node_modules/@dagrejs/dagre",
         "licenseFile": "downloads/@dagrejs/dagre@3.1.5-LICENSE.txt"
     },
-    "@tanstack/charts@1.5.1": {
+    "@tanstack/charts@1.6.1": {
         "licenses": "MIT",
         "repository": "https://github.com/TanStack/charts",
         "path": "node_modules/@tanstack/charts",
-        "licenseFile": "downloads/@tanstack/charts@1.5.1-LICENSE.txt"
+        "licenseFile": "downloads/@tanstack/charts@1.6.1-LICENSE.txt"
     },
     "@unovis/ts@1.9.0": {
         "licenses": "Apache-2.0",

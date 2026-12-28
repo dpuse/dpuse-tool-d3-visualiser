@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "0.15.0",
-    "generatedAt": "2026-12-28T12:07:49.627Z",
+    "generatedAt": "2026-12-28T14:12:53.273Z",
     "integration": "vite",
     "sources": false,
     "gzip": true,
@@ -31,78 +31,78 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 8092,
-      "gzip": 1471,
+      "uncompressed": 4396,
+      "gzip": 700,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 479,
+      "uncompressed": 495,
       "gzip": 130,
       "brotli": 0,
-      "parent": "dist/d3-hierarchy-D_Y8Psjo.js"
+      "parent": "dist/d3-hierarchy-C82qSGFF.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 2149,
-      "gzip": 308,
+      "uncompressed": 1116,
+      "gzip": 129,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 822,
-      "gzip": 139,
+      "uncompressed": 1004,
+      "gzip": 134,
       "brotli": 0,
-      "parent": "dist/d3-selection-CeAbYHjt.js"
+      "parent": "dist/d3-selection-CHInksS9.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 2213,
-      "gzip": 284,
+      "uncompressed": 2305,
+      "gzip": 262,
       "brotli": 0,
-      "parent": "dist/d3-shape-0i0aK219.js"
+      "parent": "dist/d3-shape-8uQE-ATq.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 4198,
-      "gzip": 216,
+      "uncompressed": 5665,
+      "gzip": 204,
       "brotli": 0,
-      "parent": "dist/erdDiagram-C7opozAE.js"
+      "parent": "dist/erdDiagram-CQ-CkMEl.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 2927,
-      "gzip": 309,
+      "uncompressed": 3143,
+      "gzip": 217,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 190,
-      "gzip": 100,
+      "uncompressed": 172,
+      "gzip": 87,
       "brotli": 0,
       "parent": "dist/palette-D5DTPmuA.js"
     },
@@ -111,89 +111,89 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 1037,
-      "gzip": 228,
+      "uncompressed": 1250,
+      "gzip": 176,
       "brotli": 0,
-      "parent": "dist/sankeyDiagram-KzASX1lV.js"
+      "parent": "dist/sankeyDiagram-w2b9iy3_.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 2513,
-      "gzip": 263,
+      "uncompressed": 1630,
+      "gzip": 130,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 644,
-      "gzip": 152,
+      "uncompressed": 436,
+      "gzip": 97,
       "brotli": 0,
-      "parent": "dist/string-DSC2VHVT.js"
+      "parent": "dist/string-DaXXpFzK.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 9770,
-      "gzip": 584,
+      "uncompressed": 10393,
+      "gzip": 257,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "chunk",
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 297,
-      "gzip": 165,
+      "uncompressed": 282,
+      "gzip": 160,
       "brotli": 0,
-      "parent": "dist/treeDiagram-DYKTiQdx.js"
+      "parent": "dist/treeDiagram-Cdeo7wKx.js"
     },
     {
       "kind": "asset",
-      "name": "dist/chordDiagram-DpnyH1E4.js",
+      "name": "dist/chordDiagram-DfXS6fDp.js",
       "type": "script",
-      "uncompressed": 58386,
-      "gzip": 18189,
+      "uncompressed": 59241,
+      "gzip": 18306,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/d3-hierarchy-D_Y8Psjo.js",
+      "name": "dist/d3-hierarchy-C82qSGFF.js",
       "type": "script",
-      "uncompressed": 8404,
-      "gzip": 2859,
+      "uncompressed": 8408,
+      "gzip": 2862,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/d3-scale-Co6zOOYk.js",
+      "name": "dist/d3-scale-dzVyhUuZ.js",
       "type": "script",
-      "uncompressed": 18407,
-      "gzip": 5995,
+      "uncompressed": 18635,
+      "gzip": 6043,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/d3-selection-CeAbYHjt.js",
+      "name": "dist/d3-selection-CHInksS9.js",
       "type": "script",
-      "uncompressed": 15927,
-      "gzip": 4447,
+      "uncompressed": 15987,
+      "gzip": 4333,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/d3-shape-0i0aK219.js",
+      "name": "dist/d3-shape-8uQE-ATq.js",
       "type": "script",
-      "uncompressed": 37772,
-      "gzip": 8083,
+      "uncompressed": 37882,
+      "gzip": 8122,
       "brotli": 0
     },
     {
@@ -201,23 +201,23 @@
       "name": "dist/dpuse-tool-d3-visualiser.es.js",
       "type": "script",
       "uncompressed": 1729,
-      "gzip": 432,
+      "gzip": 434,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/erdDiagram-C7opozAE.js",
+      "name": "dist/erdDiagram-CQ-CkMEl.js",
       "type": "script",
-      "uncompressed": 66982,
-      "gzip": 19052,
+      "uncompressed": 67997,
+      "gzip": 19089,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/networkDiagram-BSzrL8r_.js",
+      "name": "dist/networkDiagram-CrI9cr38.js",
       "type": "script",
-      "uncompressed": 50253,
-      "gzip": 15278,
+      "uncompressed": 51313,
+      "gzip": 15526,
       "brotli": 0
     },
     {
@@ -230,42 +230,42 @@
     },
     {
       "kind": "asset",
-      "name": "dist/sankeyDiagram-KzASX1lV.js",
+      "name": "dist/sankeyDiagram-w2b9iy3_.js",
       "type": "script",
-      "uncompressed": 10745,
-      "gzip": 3441,
+      "uncompressed": 11186,
+      "gzip": 3512,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/src-DWlRCrGP.js",
+      "name": "dist/src-B2Bun3ge.js",
       "type": "script",
-      "uncompressed": 21233,
-      "gzip": 6121,
+      "uncompressed": 21916,
+      "gzip": 6131,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/string-DSC2VHVT.js",
+      "name": "dist/string-DaXXpFzK.js",
       "type": "script",
-      "uncompressed": 10613,
-      "gzip": 3860,
+      "uncompressed": 10659,
+      "gzip": 3882,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/tanStackCharts-DUTLfuyF.js",
+      "name": "dist/tanStackCharts-D0BNciH8.js",
       "type": "script",
-      "uncompressed": 127826,
-      "gzip": 37470,
+      "uncompressed": 130493,
+      "gzip": 38013,
       "brotli": 0
     },
     {
       "kind": "asset",
-      "name": "dist/treeDiagram-DYKTiQdx.js",
+      "name": "dist/treeDiagram-Cdeo7wKx.js",
       "type": "script",
-      "uncompressed": 2298,
-      "gzip": 1081,
+      "uncompressed": 2283,
+      "gzip": 1077,
       "brotli": 0
     },
     {
@@ -280,10 +280,10 @@
       "name": "node_modules/@dagrejs/dagre/dist/dagre.esm.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 59285,
-      "gzip": 17374,
+      "uncompressed": 58839,
+      "gzip": 17408,
       "brotli": 0,
-      "parent": "dist/erdDiagram-C7opozAE.js"
+      "parent": "dist/erdDiagram-CQ-CkMEl.js"
     },
     {
       "kind": "filesystem",
@@ -305,9 +305,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 108,
-      "gzip": 88,
+      "gzip": 87,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -363,10 +363,10 @@
       "name": "node_modules/@tanstack/charts/dist/bar.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5412,
-      "gzip": 1887,
+      "uncompressed": 5442,
+      "gzip": 1910,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -394,10 +394,10 @@
       "name": "node_modules/@tanstack/charts/dist/configured-scale.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3541,
-      "gzip": 1118,
+      "uncompressed": 3555,
+      "gzip": 1126,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -425,10 +425,10 @@
       "name": "node_modules/@tanstack/charts/dist/cursor-host-contract.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 175,
-      "gzip": 122,
+      "uncompressed": 173,
+      "gzip": 120,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -456,10 +456,10 @@
       "name": "node_modules/@tanstack/charts/dist/default-focus-internal.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 178,
-      "gzip": 125,
+      "uncompressed": 225,
+      "gzip": 149,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -494,10 +494,10 @@
       "name": "node_modules/@tanstack/charts/dist/dom-text.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2997,
-      "gzip": 956,
+      "uncompressed": 3037,
+      "gzip": 982,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -511,10 +511,10 @@
       "name": "node_modules/@tanstack/charts/dist/dom.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 674,
-      "gzip": 310,
+      "uncompressed": 730,
+      "gzip": 338,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -549,10 +549,10 @@
       "name": "node_modules/@tanstack/charts/dist/focus-coordinate-internal.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 169,
-      "gzip": 120,
+      "uncompressed": 243,
+      "gzip": 164,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -566,10 +566,10 @@
       "name": "node_modules/@tanstack/charts/dist/focus-disabled.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 71,
-      "gzip": 59,
+      "uncompressed": 119,
+      "gzip": 94,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -583,10 +583,10 @@
       "name": "node_modules/@tanstack/charts/dist/focus-layer.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4070,
-      "gzip": 1175,
+      "uncompressed": 4123,
+      "gzip": 1196,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -614,10 +614,10 @@
       "name": "node_modules/@tanstack/charts/dist/focus.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1124,
-      "gzip": 444,
+      "uncompressed": 1172,
+      "gzip": 476,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -638,10 +638,10 @@
       "name": "node_modules/@tanstack/charts/dist/group.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 55,
-      "gzip": 61,
+      "uncompressed": 101,
+      "gzip": 91,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -655,10 +655,10 @@
       "name": "node_modules/@tanstack/charts/dist/guide-layout.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3479,
-      "gzip": 1131,
+      "uncompressed": 3516,
+      "gzip": 1159,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -686,10 +686,10 @@
       "name": "node_modules/@tanstack/charts/dist/interaction.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2385,
-      "gzip": 739,
+      "uncompressed": 2376,
+      "gzip": 726,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -752,10 +752,10 @@
       "name": "node_modules/@tanstack/charts/dist/mark-state-transition.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 220,
-      "gzip": 148,
+      "uncompressed": 218,
+      "gzip": 146,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -769,10 +769,10 @@
       "name": "node_modules/@tanstack/charts/dist/mark-state.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3540,
-      "gzip": 1170,
+      "uncompressed": 3597,
+      "gzip": 1187,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -793,10 +793,10 @@
       "name": "node_modules/@tanstack/charts/dist/mark.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2540,
-      "gzip": 847,
+      "uncompressed": 2584,
+      "gzip": 872,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -810,10 +810,10 @@
       "name": "node_modules/@tanstack/charts/dist/markup-internal.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 357,
-      "gzip": 189,
+      "uncompressed": 426,
+      "gzip": 227,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -827,10 +827,10 @@
       "name": "node_modules/@tanstack/charts/dist/materialized-channel-internal.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 96,
-      "gzip": 88,
+      "uncompressed": 100,
+      "gzip": 91,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -844,10 +844,10 @@
       "name": "node_modules/@tanstack/charts/dist/nearest.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 7688,
-      "gzip": 2059,
+      "uncompressed": 7749,
+      "gzip": 2085,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -868,10 +868,10 @@
       "name": "node_modules/@tanstack/charts/dist/reconcile.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5056,
-      "gzip": 1544,
+      "uncompressed": 5101,
+      "gzip": 1565,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -885,10 +885,10 @@
       "name": "node_modules/@tanstack/charts/dist/rect-radius-internal.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1797,
-      "gzip": 519,
+      "uncompressed": 1838,
+      "gzip": 547,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -902,10 +902,10 @@
       "name": "node_modules/@tanstack/charts/dist/rect-radius-state-internal.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 314,
-      "gzip": 163,
+      "uncompressed": 378,
+      "gzip": 197,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -933,10 +933,10 @@
       "name": "node_modules/@tanstack/charts/dist/renderer-rect.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1101,
-      "gzip": 406,
+      "uncompressed": 1168,
+      "gzip": 439,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -950,10 +950,10 @@
       "name": "node_modules/@tanstack/charts/dist/renderer.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 17333,
-      "gzip": 4705,
+      "uncompressed": 17502,
+      "gzip": 4731,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -995,10 +995,10 @@
       "name": "node_modules/@tanstack/charts/dist/runtime.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 393,
-      "gzip": 187,
+      "uncompressed": 449,
+      "gzip": 215,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -1012,10 +1012,10 @@
       "name": "node_modules/@tanstack/charts/dist/scale-input.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2303,
-      "gzip": 728,
+      "uncompressed": 2272,
+      "gzip": 725,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -1029,10 +1029,10 @@
       "name": "node_modules/@tanstack/charts/dist/scales.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2933,
-      "gzip": 944,
+      "uncompressed": 2917,
+      "gzip": 927,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -1060,10 +1060,10 @@
       "name": "node_modules/@tanstack/charts/dist/scene-motion-internal.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 54,
-      "gzip": 60,
+      "uncompressed": 115,
+      "gzip": 100,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -1077,10 +1077,10 @@
       "name": "node_modules/@tanstack/charts/dist/scene-point-map.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 596,
-      "gzip": 225,
+      "uncompressed": 651,
+      "gzip": 256,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -1094,10 +1094,10 @@
       "name": "node_modules/@tanstack/charts/dist/scene-point-ownership-internal.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1720,
-      "gzip": 575,
+      "uncompressed": 1773,
+      "gzip": 602,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -1111,10 +1111,10 @@
       "name": "node_modules/@tanstack/charts/dist/scene-source.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 55,
-      "gzip": 61,
+      "uncompressed": 120,
+      "gzip": 103,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -1128,10 +1128,10 @@
       "name": "node_modules/@tanstack/charts/dist/scene.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 22859,
-      "gzip": 5916,
+      "uncompressed": 22922,
+      "gzip": 5909,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -1145,10 +1145,10 @@
       "name": "node_modules/@tanstack/charts/dist/stack-ends-internal.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2818,
+      "uncompressed": 2851,
       "gzip": 900,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -1162,10 +1162,10 @@
       "name": "node_modules/@tanstack/charts/dist/stack-internal.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3873,
-      "gzip": 1269,
+      "uncompressed": 3916,
+      "gzip": 1280,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -1186,10 +1186,10 @@
       "name": "node_modules/@tanstack/charts/dist/svg-coordinates.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 408,
-      "gzip": 208,
+      "uncompressed": 406,
+      "gzip": 206,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -1203,10 +1203,10 @@
       "name": "node_modules/@tanstack/charts/dist/svg-focus-guide-layer.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1165,
-      "gzip": 433,
+      "uncompressed": 1217,
+      "gzip": 458,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -1220,10 +1220,10 @@
       "name": "node_modules/@tanstack/charts/dist/svg-focus-guide-serializer.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2846,
-      "gzip": 962,
+      "uncompressed": 2891,
+      "gzip": 975,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -1237,10 +1237,10 @@
       "name": "node_modules/@tanstack/charts/dist/svg-render-context-internal.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 197,
-      "gzip": 128,
+      "uncompressed": 194,
+      "gzip": 123,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -1254,10 +1254,10 @@
       "name": "node_modules/@tanstack/charts/dist/svg-renderer.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4426,
-      "gzip": 1466,
+      "uncompressed": 4428,
+      "gzip": 1463,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -1271,10 +1271,10 @@
       "name": "node_modules/@tanstack/charts/dist/svg-surface.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2719,
-      "gzip": 982,
+      "uncompressed": 2938,
+      "gzip": 1033,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -1288,10 +1288,10 @@
       "name": "node_modules/@tanstack/charts/dist/svg.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1374,
-      "gzip": 535,
+      "uncompressed": 1494,
+      "gzip": 584,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -1319,21 +1319,21 @@
       "name": "node_modules/@tanstack/charts/dist/transform-bin-xy.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3636
+      "uncompressed": 3557
     },
     {
       "kind": "filesystem",
       "name": "node_modules/@tanstack/charts/dist/transform-bin.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4582
+      "uncompressed": 4503
     },
     {
       "kind": "filesystem",
       "name": "node_modules/@tanstack/charts/dist/transform-cumulative.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1051
+      "uncompressed": 1258
     },
     {
       "kind": "filesystem",
@@ -1354,35 +1354,35 @@
       "name": "node_modules/@tanstack/charts/dist/transform-internal.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2523
+      "uncompressed": 2756
     },
     {
       "kind": "filesystem",
       "name": "node_modules/@tanstack/charts/dist/transform-mosaic.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 7294
+      "uncompressed": 7082
     },
     {
       "kind": "filesystem",
       "name": "node_modules/@tanstack/charts/dist/transform-normalize.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1938
+      "uncompressed": 1859
     },
     {
       "kind": "filesystem",
       "name": "node_modules/@tanstack/charts/dist/transform-rank.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1677
+      "uncompressed": 1598
     },
     {
       "kind": "filesystem",
       "name": "node_modules/@tanstack/charts/dist/transform-reduce-internal.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1880
+      "uncompressed": 2318
     },
     {
       "kind": "filesystem",
@@ -1396,21 +1396,21 @@
       "name": "node_modules/@tanstack/charts/dist/transform-rolling-window.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1887
+      "uncompressed": 1122
     },
     {
       "kind": "filesystem",
       "name": "node_modules/@tanstack/charts/dist/transform-select.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1926
+      "uncompressed": 1847
     },
     {
       "kind": "filesystem",
       "name": "node_modules/@tanstack/charts/dist/transform-stack.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2806
+      "uncompressed": 2562
     },
     {
       "kind": "filesystem",
@@ -1424,7 +1424,7 @@
       "name": "node_modules/@tanstack/charts/dist/transform-waterfall.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2059
+      "uncompressed": 1980
     },
     {
       "kind": "filesystem",
@@ -1466,10 +1466,10 @@
       "name": "node_modules/@tanstack/charts/node_modules/d3-scale/src/band.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1355,
-      "gzip": 412,
+      "uncompressed": 1356,
+      "gzip": 409,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -1518,10 +1518,10 @@
       "name": "node_modules/@tanstack/charts/node_modules/d3-scale/src/init.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 144,
-      "gzip": 102,
+      "uncompressed": 214,
+      "gzip": 134,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -1563,10 +1563,10 @@
       "name": "node_modules/@tanstack/charts/node_modules/d3-scale/src/ordinal.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 624,
-      "gzip": 262,
+      "uncompressed": 691,
+      "gzip": 297,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -2133,10 +2133,10 @@
       "name": "node_modules/@unovis/ts/components/chord-diagram/config.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 403,
-      "gzip": 198,
+      "uncompressed": 471,
+      "gzip": 219,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -2150,10 +2150,10 @@
       "name": "node_modules/@unovis/ts/components/chord-diagram/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5523,
-      "gzip": 1415,
+      "uncompressed": 5535,
+      "gzip": 1358,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -2167,10 +2167,10 @@
       "name": "node_modules/@unovis/ts/components/chord-diagram/modules/label.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2043,
-      "gzip": 610,
+      "uncompressed": 2107,
+      "gzip": 614,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -2184,10 +2184,10 @@
       "name": "node_modules/@unovis/ts/components/chord-diagram/modules/layout.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1846,
-      "gzip": 624,
+      "uncompressed": 1879,
+      "gzip": 619,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -2201,10 +2201,10 @@
       "name": "node_modules/@unovis/ts/components/chord-diagram/modules/link.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1072,
-      "gzip": 392,
+      "uncompressed": 1174,
+      "gzip": 417,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -2218,10 +2218,10 @@
       "name": "node_modules/@unovis/ts/components/chord-diagram/modules/node.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 747,
-      "gzip": 297,
+      "uncompressed": 808,
+      "gzip": 314,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -2235,10 +2235,10 @@
       "name": "node_modules/@unovis/ts/components/chord-diagram/style.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 189,
-      "gzip": 85,
+      "uncompressed": 2022,
+      "gzip": 383,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -2252,10 +2252,10 @@
       "name": "node_modules/@unovis/ts/components/chord-diagram/types.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 97,
-      "gzip": 76,
+      "uncompressed": 146,
+      "gzip": 104,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3368,10 +3368,10 @@
       "name": "node_modules/@unovis/ts/containers/single-container/config.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 58,
-      "gzip": 55,
+      "uncompressed": 123,
+      "gzip": 86,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3385,10 +3385,10 @@
       "name": "node_modules/@unovis/ts/containers/single-container/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3077,
-      "gzip": 854,
+      "uncompressed": 3130,
+      "gzip": 842,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3416,10 +3416,10 @@
       "name": "node_modules/@unovis/ts/core/component/config.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 52,
-      "gzip": 52,
+      "uncompressed": 100,
+      "gzip": 79,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3433,10 +3433,10 @@
       "name": "node_modules/@unovis/ts/core/component/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2500,
-      "gzip": 723,
+      "uncompressed": 2606,
+      "gzip": 734,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3457,10 +3457,10 @@
       "name": "node_modules/@unovis/ts/core/container/config.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 237,
-      "gzip": 115,
+      "uncompressed": 289,
+      "gzip": 136,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3474,10 +3474,10 @@
       "name": "node_modules/@unovis/ts/core/container/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3937,
-      "gzip": 954,
+      "uncompressed": 3966,
+      "gzip": 929,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3491,10 +3491,10 @@
       "name": "node_modules/@unovis/ts/core/container/style.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 8,
-      "gzip": 21,
+      "uncompressed": 295,
+      "gzip": 160,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3522,10 +3522,10 @@
       "name": "node_modules/@unovis/ts/data-models/core.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 116,
-      "gzip": 74,
+      "uncompressed": 168,
+      "gzip": 98,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3539,10 +3539,10 @@
       "name": "node_modules/@unovis/ts/data-models/graph.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3250,
-      "gzip": 861,
+      "uncompressed": 3313,
+      "gzip": 856,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3591,10 +3591,10 @@
       "name": "node_modules/@unovis/ts/styles/colors.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 441,
-      "gzip": 211,
+      "uncompressed": 442,
+      "gzip": 200,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3608,10 +3608,10 @@
       "name": "node_modules/@unovis/ts/styles/constants.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 141,
-      "gzip": 103,
+      "uncompressed": 148,
+      "gzip": 107,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3625,10 +3625,10 @@
       "name": "node_modules/@unovis/ts/styles/css.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1414,
-      "gzip": 560,
+      "uncompressed": 1515,
+      "gzip": 580,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3649,10 +3649,10 @@
       "name": "node_modules/@unovis/ts/styles/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1005,
-      "gzip": 385,
+      "uncompressed": 1247,
+      "gzip": 470,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3666,10 +3666,10 @@
       "name": "node_modules/@unovis/ts/styles/patterns.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2118,
-      "gzip": 710,
+      "uncompressed": 2448,
+      "gzip": 750,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3704,10 +3704,10 @@
       "name": "node_modules/@unovis/ts/types/component.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 308,
-      "gzip": 157,
+      "uncompressed": 339,
+      "gzip": 173,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3721,10 +3721,10 @@
       "name": "node_modules/@unovis/ts/types/curve.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 280,
-      "gzip": 134,
+      "uncompressed": 342,
+      "gzip": 159,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3836,10 +3836,10 @@
       "name": "node_modules/@unovis/ts/types/text.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 102,
-      "gzip": 82,
+      "uncompressed": 147,
+      "gzip": 102,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3860,10 +3860,10 @@
       "name": "node_modules/@unovis/ts/utils/cache.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 143,
-      "gzip": 103,
+      "uncompressed": 192,
+      "gzip": 123,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3877,10 +3877,10 @@
       "name": "node_modules/@unovis/ts/utils/color.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 704,
-      "gzip": 313,
+      "uncompressed": 749,
+      "gzip": 323,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3908,10 +3908,10 @@
       "name": "node_modules/@unovis/ts/utils/d3.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 140,
-      "gzip": 98,
+      "uncompressed": 205,
+      "gzip": 123,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3925,10 +3925,10 @@
       "name": "node_modules/@unovis/ts/utils/data.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1620,
-      "gzip": 495,
+      "uncompressed": 1647,
+      "gzip": 491,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3963,10 +3963,10 @@
       "name": "node_modules/@unovis/ts/utils/interpolate-path/constants.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 230,
-      "gzip": 126,
+      "uncompressed": 289,
+      "gzip": 154,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -3980,10 +3980,10 @@
       "name": "node_modules/@unovis/ts/utils/interpolate-path/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2362,
-      "gzip": 730,
+      "uncompressed": 2383,
+      "gzip": 719,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -4004,10 +4004,10 @@
       "name": "node_modules/@unovis/ts/utils/misc.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 600,
-      "gzip": 276,
+      "uncompressed": 647,
+      "gzip": 294,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -4021,10 +4021,10 @@
       "name": "node_modules/@unovis/ts/utils/path.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 134,
-      "gzip": 100,
+      "uncompressed": 135,
+      "gzip": 97,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -4039,9 +4039,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 171,
-      "gzip": 112,
+      "gzip": 108,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -4076,10 +4076,10 @@
       "name": "node_modules/@unovis/ts/utils/text-measure.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1329,
+      "uncompressed": 1358,
       "gzip": 540,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -4100,10 +4100,10 @@
       "name": "node_modules/@unovis/ts/utils/text.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 983,
-      "gzip": 357,
+      "uncompressed": 1026,
+      "gzip": 361,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -4117,10 +4117,10 @@
       "name": "node_modules/@unovis/ts/utils/theme.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 98,
-      "gzip": 60,
+      "uncompressed": 147,
+      "gzip": 90,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -4135,9 +4135,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1847,
-      "gzip": 564,
+      "gzip": 539,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -4165,10 +4165,10 @@
       "name": "node_modules/d3-array/src/ascending.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 102,
-      "gzip": 68,
+      "uncompressed": 145,
+      "gzip": 88,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -4189,10 +4189,10 @@
       "name": "node_modules/d3-array/src/bisect.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 48,
-      "gzip": 48,
+      "uncompressed": 127,
+      "gzip": 80,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -4206,10 +4206,10 @@
       "name": "node_modules/d3-array/src/bisector.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 691,
-      "gzip": 213,
+      "uncompressed": 730,
+      "gzip": 223,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -4258,10 +4258,10 @@
       "name": "node_modules/d3-array/src/descending.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 102,
-      "gzip": 68,
+      "uncompressed": 143,
+      "gzip": 88,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -4338,10 +4338,10 @@
       "name": "node_modules/d3-array/src/group.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 458,
-      "gzip": 202,
+      "uncompressed": 499,
+      "gzip": 214,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -4362,10 +4362,10 @@
       "name": "node_modules/d3-array/src/identity.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 29,
-      "gzip": 37,
+      "uncompressed": 67,
+      "gzip": 64,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -4414,8 +4414,8 @@
       "name": "node_modules/d3-array/src/max.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 241,
-      "gzip": 133,
+      "uncompressed": 259,
+      "gzip": 146,
       "brotli": 0,
       "parent": "dist/palette-D5DTPmuA.js"
     },
@@ -4459,10 +4459,10 @@
       "name": "node_modules/d3-array/src/min.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 241,
-      "gzip": 136,
+      "uncompressed": 240,
+      "gzip": 135,
       "brotli": 0,
-      "parent": "dist/sankeyDiagram-KzASX1lV.js"
+      "parent": "dist/sankeyDiagram-w2b9iy3_.js"
     },
     {
       "kind": "filesystem",
@@ -4498,9 +4498,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 46,
-      "gzip": 46,
+      "gzip": 44,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -4542,10 +4542,10 @@
       "name": "node_modules/d3-array/src/range.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 223,
-      "gzip": 129,
+      "uncompressed": 267,
+      "gzip": 144,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -4615,10 +4615,10 @@
       "name": "node_modules/d3-array/src/sum.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 165,
-      "gzip": 115,
+      "uncompressed": 204,
+      "gzip": 142,
       "brotli": 0,
-      "parent": "dist/sankeyDiagram-KzASX1lV.js"
+      "parent": "dist/sankeyDiagram-w2b9iy3_.js"
     },
     {
       "kind": "filesystem",
@@ -4660,10 +4660,10 @@
       "name": "node_modules/d3-array/src/ticks.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1169,
-      "gzip": 340,
+      "uncompressed": 1205,
+      "gzip": 341,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -4747,10 +4747,10 @@
       "name": "node_modules/d3-chord/dist/d3-chord.mjs",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2422,
-      "gzip": 597,
+      "uncompressed": 2488,
+      "gzip": 601,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -4764,10 +4764,10 @@
       "name": "node_modules/d3-color/src/color.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 8280,
-      "gzip": 2762,
+      "uncompressed": 8320,
+      "gzip": 2733,
       "brotli": 0,
-      "parent": "dist/string-DSC2VHVT.js"
+      "parent": "dist/string-DaXXpFzK.js"
     },
     {
       "kind": "filesystem",
@@ -4788,10 +4788,10 @@
       "name": "node_modules/d3-color/src/define.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 171,
-      "gzip": 125,
+      "uncompressed": 209,
+      "gzip": 144,
       "brotli": 0,
-      "parent": "dist/string-DSC2VHVT.js"
+      "parent": "dist/string-DaXXpFzK.js"
     },
     {
       "kind": "filesystem",
@@ -4826,10 +4826,10 @@
       "name": "node_modules/d3-dispatch/src/dispatch.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1842,
-      "gzip": 475,
+      "uncompressed": 1876,
+      "gzip": 464,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -4850,10 +4850,10 @@
       "name": "node_modules/d3-drag/dist/d3-drag.mjs",
       "type": "script",
       "format": "esm",
-      "uncompressed": 4388,
-      "gzip": 1366,
+      "uncompressed": 4446,
+      "gzip": 1391,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "filesystem",
@@ -4889,9 +4889,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 79,
-      "gzip": 49,
+      "gzip": 47,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -4961,10 +4961,10 @@
       "name": "node_modules/d3-force/dist/d3-force.mjs",
       "type": "script",
       "format": "esm",
-      "uncompressed": 7774,
-      "gzip": 2265,
+      "uncompressed": 7816,
+      "gzip": 2276,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "filesystem",
@@ -4978,10 +4978,10 @@
       "name": "node_modules/d3-format/src/defaultLocale.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 96,
-      "gzip": 75,
+      "uncompressed": 143,
+      "gzip": 95,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -4995,10 +4995,10 @@
       "name": "node_modules/d3-format/src/exponent.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 60,
-      "gzip": 56,
+      "uncompressed": 109,
+      "gzip": 82,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -5012,10 +5012,10 @@
       "name": "node_modules/d3-format/src/formatDecimal.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 342,
-      "gzip": 174,
+      "uncompressed": 384,
+      "gzip": 184,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -5029,10 +5029,10 @@
       "name": "node_modules/d3-format/src/formatGroup.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 283,
-      "gzip": 148,
+      "uncompressed": 282,
+      "gzip": 138,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -5046,10 +5046,10 @@
       "name": "node_modules/d3-format/src/formatNumerals.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 99,
-      "gzip": 59,
+      "uncompressed": 100,
+      "gzip": 55,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -5063,10 +5063,10 @@
       "name": "node_modules/d3-format/src/formatPrefixAuto.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 365,
-      "gzip": 176,
+      "uncompressed": 412,
+      "gzip": 187,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -5080,10 +5080,10 @@
       "name": "node_modules/d3-format/src/formatRounded.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 234,
-      "gzip": 120,
+      "uncompressed": 279,
+      "gzip": 138,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -5097,10 +5097,10 @@
       "name": "node_modules/d3-format/src/formatSpecifier.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1149,
-      "gzip": 360,
+      "uncompressed": 1197,
+      "gzip": 365,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -5114,10 +5114,10 @@
       "name": "node_modules/d3-format/src/formatTrim.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 264,
-      "gzip": 134,
+      "uncompressed": 262,
+      "gzip": 127,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -5131,10 +5131,10 @@
       "name": "node_modules/d3-format/src/formatTypes.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 363,
-      "gzip": 137,
+      "uncompressed": 453,
+      "gzip": 164,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -5148,10 +5148,10 @@
       "name": "node_modules/d3-format/src/identity.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 28,
-      "gzip": 34,
+      "uncompressed": 68,
+      "gzip": 59,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -5172,10 +5172,10 @@
       "name": "node_modules/d3-format/src/locale.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2502,
-      "gzip": 815,
+      "uncompressed": 2700,
+      "gzip": 811,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -5189,10 +5189,10 @@
       "name": "node_modules/d3-format/src/precisionFixed.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 56,
-      "gzip": 51,
+      "uncompressed": 104,
+      "gzip": 79,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -5206,10 +5206,10 @@
       "name": "node_modules/d3-format/src/precisionPrefix.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 112,
-      "gzip": 76,
+      "uncompressed": 159,
+      "gzip": 95,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -5223,10 +5223,10 @@
       "name": "node_modules/d3-format/src/precisionRound.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 97,
-      "gzip": 69,
+      "uncompressed": 139,
+      "gzip": 85,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -6409,10 +6409,10 @@
       "name": "node_modules/d3-hierarchy/dist/d3-hierarchy.mjs",
       "type": "script",
       "format": "esm",
-      "uncompressed": 7925,
-      "gzip": 2729,
+      "uncompressed": 7913,
+      "gzip": 2732,
       "brotli": 0,
-      "parent": "dist/d3-hierarchy-D_Y8Psjo.js"
+      "parent": "dist/d3-hierarchy-C82qSGFF.js"
     },
     {
       "kind": "filesystem",
@@ -6427,9 +6427,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 262,
-      "gzip": 124,
+      "gzip": 116,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -6457,10 +6457,10 @@
       "name": "node_modules/d3-interpolate/src/color.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 359,
-      "gzip": 170,
+      "uncompressed": 447,
+      "gzip": 210,
       "brotli": 0,
-      "parent": "dist/string-DSC2VHVT.js"
+      "parent": "dist/string-DaXXpFzK.js"
     },
     {
       "kind": "filesystem",
@@ -6475,9 +6475,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 24,
-      "gzip": 36,
+      "gzip": 35,
       "brotli": 0,
-      "parent": "dist/string-DSC2VHVT.js"
+      "parent": "dist/string-DaXXpFzK.js"
     },
     {
       "kind": "filesystem",
@@ -6498,10 +6498,10 @@
       "name": "node_modules/d3-interpolate/src/date.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 139,
-      "gzip": 92,
+      "uncompressed": 140,
+      "gzip": 87,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -6557,10 +6557,10 @@
       "name": "node_modules/d3-interpolate/src/number.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 89,
-      "gzip": 79,
+      "uncompressed": 134,
+      "gzip": 112,
       "brotli": 0,
-      "parent": "dist/string-DSC2VHVT.js"
+      "parent": "dist/string-DaXXpFzK.js"
     },
     {
       "kind": "filesystem",
@@ -6574,10 +6574,10 @@
       "name": "node_modules/d3-interpolate/src/numberArray.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 250,
-      "gzip": 142,
+      "uncompressed": 301,
+      "gzip": 158,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -6592,9 +6592,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 243,
-      "gzip": 117,
+      "gzip": 109,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -6622,10 +6622,10 @@
       "name": "node_modules/d3-interpolate/src/rgb.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 285,
-      "gzip": 168,
+      "uncompressed": 328,
+      "gzip": 193,
       "brotli": 0,
-      "parent": "dist/string-DSC2VHVT.js"
+      "parent": "dist/string-DaXXpFzK.js"
     },
     {
       "kind": "filesystem",
@@ -6639,10 +6639,10 @@
       "name": "node_modules/d3-interpolate/src/round.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 102,
-      "gzip": 72,
+      "uncompressed": 101,
+      "gzip": 68,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -6657,9 +6657,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 761,
-      "gzip": 368,
+      "gzip": 358,
       "brotli": 0,
-      "parent": "dist/string-DSC2VHVT.js"
+      "parent": "dist/string-DaXXpFzK.js"
     },
     {
       "kind": "filesystem",
@@ -6673,10 +6673,10 @@
       "name": "node_modules/d3-interpolate/src/transform/decompose.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 480,
-      "gzip": 161,
+      "uncompressed": 534,
+      "gzip": 175,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -6690,10 +6690,10 @@
       "name": "node_modules/d3-interpolate/src/transform/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1318,
-      "gzip": 331,
+      "uncompressed": 1358,
+      "gzip": 328,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -6707,10 +6707,10 @@
       "name": "node_modules/d3-interpolate/src/transform/parse.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 400,
-      "gzip": 173,
+      "uncompressed": 454,
+      "gzip": 184,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -6724,10 +6724,10 @@
       "name": "node_modules/d3-interpolate/src/value.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 323,
-      "gzip": 155,
+      "uncompressed": 485,
+      "gzip": 178,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -6741,10 +6741,10 @@
       "name": "node_modules/d3-interpolate/src/zoom.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 989,
-      "gzip": 402,
+      "uncompressed": 1028,
+      "gzip": 424,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "filesystem",
@@ -6758,10 +6758,10 @@
       "name": "node_modules/d3-path/dist/d3-path.mjs",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3046,
-      "gzip": 1113,
+      "uncompressed": 3089,
+      "gzip": 1150,
       "brotli": 0,
-      "parent": "dist/d3-shape-0i0aK219.js"
+      "parent": "dist/d3-shape-8uQE-ATq.js"
     },
     {
       "kind": "filesystem",
@@ -6775,10 +6775,10 @@
       "name": "node_modules/d3-quadtree/src/add.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1272,
-      "gzip": 475,
+      "uncompressed": 1352,
+      "gzip": 510,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "filesystem",
@@ -6792,10 +6792,10 @@
       "name": "node_modules/d3-quadtree/src/cover.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 627,
-      "gzip": 278,
+      "uncompressed": 647,
+      "gzip": 287,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "filesystem",
@@ -6812,7 +6812,7 @@
       "uncompressed": 114,
       "gzip": 101,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "filesystem",
@@ -6829,7 +6829,7 @@
       "uncompressed": 175,
       "gzip": 122,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "filesystem",
@@ -6843,10 +6843,10 @@
       "name": "node_modules/d3-quadtree/src/find.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 848,
-      "gzip": 381,
+      "uncompressed": 851,
+      "gzip": 385,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "filesystem",
@@ -6867,10 +6867,10 @@
       "name": "node_modules/d3-quadtree/src/quad.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 97,
-      "gzip": 78,
+      "uncompressed": 134,
+      "gzip": 106,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "filesystem",
@@ -6884,10 +6884,10 @@
       "name": "node_modules/d3-quadtree/src/quadtree.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 915,
-      "gzip": 379,
+      "uncompressed": 1376,
+      "gzip": 449,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "filesystem",
@@ -6901,10 +6901,10 @@
       "name": "node_modules/d3-quadtree/src/remove.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 920,
-      "gzip": 379,
+      "uncompressed": 904,
+      "gzip": 375,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "filesystem",
@@ -6919,9 +6919,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 35,
-      "gzip": 47,
+      "gzip": 48,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "filesystem",
@@ -6936,9 +6936,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 102,
-      "gzip": 92,
+      "gzip": 93,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "filesystem",
@@ -6955,7 +6955,7 @@
       "uncompressed": 448,
       "gzip": 209,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "filesystem",
@@ -6970,9 +6970,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 515,
-      "gzip": 222,
+      "gzip": 223,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "filesystem",
@@ -6986,10 +6986,10 @@
       "name": "node_modules/d3-quadtree/src/x.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 105,
-      "gzip": 87,
+      "uncompressed": 142,
+      "gzip": 117,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "filesystem",
@@ -7003,10 +7003,10 @@
       "name": "node_modules/d3-quadtree/src/y.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 105,
-      "gzip": 87,
+      "uncompressed": 192,
+      "gzip": 129,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "filesystem",
@@ -7020,10 +7020,10 @@
       "name": "node_modules/d3-sankey/src/align.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 68,
-      "gzip": 78,
+      "uncompressed": 110,
+      "gzip": 105,
       "brotli": 0,
-      "parent": "dist/sankeyDiagram-KzASX1lV.js"
+      "parent": "dist/sankeyDiagram-w2b9iy3_.js"
     },
     {
       "kind": "filesystem",
@@ -7037,10 +7037,10 @@
       "name": "node_modules/d3-sankey/src/constant.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 51,
-      "gzip": 51,
+      "uncompressed": 91,
+      "gzip": 80,
       "brotli": 0,
-      "parent": "dist/sankeyDiagram-KzASX1lV.js"
+      "parent": "dist/sankeyDiagram-w2b9iy3_.js"
     },
     {
       "kind": "filesystem",
@@ -7061,10 +7061,10 @@
       "name": "node_modules/d3-sankey/src/sankey.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5971,
-      "gzip": 1589,
+      "uncompressed": 6057,
+      "gzip": 1618,
       "brotli": 0,
-      "parent": "dist/sankeyDiagram-KzASX1lV.js"
+      "parent": "dist/sankeyDiagram-w2b9iy3_.js"
     },
     {
       "kind": "filesystem",
@@ -7078,10 +7078,10 @@
       "name": "node_modules/d3-sankey/src/sankeyLinkHorizontal.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 117,
-      "gzip": 90,
+      "uncompressed": 141,
+      "gzip": 107,
       "brotli": 0,
-      "parent": "dist/sankeyDiagram-KzASX1lV.js"
+      "parent": "dist/sankeyDiagram-w2b9iy3_.js"
     },
     {
       "kind": "filesystem",
@@ -7095,10 +7095,10 @@
       "name": "node_modules/d3-scale/dist/d3-scale.mjs",
       "type": "script",
       "format": "esm",
-      "uncompressed": 5740,
-      "gzip": 1343,
+      "uncompressed": 5727,
+      "gzip": 1273,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -7112,10 +7112,10 @@
       "name": "node_modules/d3-selection/dist/d3-selection.mjs",
       "type": "script",
       "format": "esm",
-      "uncompressed": 15105,
-      "gzip": 4308,
+      "uncompressed": 14983,
+      "gzip": 4199,
       "brotli": 0,
-      "parent": "dist/d3-selection-CeAbYHjt.js"
+      "parent": "dist/d3-selection-CHInksS9.js"
     },
     {
       "kind": "filesystem",
@@ -7129,10 +7129,10 @@
       "name": "node_modules/d3-shape/dist/d3-shape.mjs",
       "type": "script",
       "format": "esm",
-      "uncompressed": 32513,
-      "gzip": 6686,
+      "uncompressed": 32488,
+      "gzip": 6710,
       "brotli": 0,
-      "parent": "dist/d3-shape-0i0aK219.js"
+      "parent": "dist/d3-shape-8uQE-ATq.js"
     },
     {
       "kind": "filesystem",
@@ -7279,10 +7279,10 @@
       "name": "node_modules/d3-timer/src/timeout.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 124,
-      "gzip": 73,
+      "uncompressed": 182,
+      "gzip": 93,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7296,10 +7296,10 @@
       "name": "node_modules/d3-timer/src/timer.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1561,
-      "gzip": 436,
+      "uncompressed": 1597,
+      "gzip": 431,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7328,9 +7328,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 326,
-      "gzip": 140,
+      "gzip": 133,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7344,10 +7344,10 @@
       "name": "node_modules/d3-transition/src/selection/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 49,
-      "gzip": 36,
+      "uncompressed": 107,
+      "gzip": 56,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7362,9 +7362,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 63,
-      "gzip": 42,
+      "gzip": 40,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7378,10 +7378,10 @@
       "name": "node_modules/d3-transition/src/selection/transition.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 542,
-      "gzip": 210,
+      "uncompressed": 580,
+      "gzip": 217,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7395,10 +7395,10 @@
       "name": "node_modules/d3-transition/src/transition/attr.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1233,
+      "uncompressed": 1252,
       "gzip": 216,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7412,10 +7412,10 @@
       "name": "node_modules/d3-transition/src/transition/attrTween.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 741,
-      "gzip": 181,
+      "uncompressed": 794,
+      "gzip": 194,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7429,10 +7429,10 @@
       "name": "node_modules/d3-transition/src/transition/delay.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 306,
-      "gzip": 111,
+      "uncompressed": 350,
+      "gzip": 122,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7446,10 +7446,10 @@
       "name": "node_modules/d3-transition/src/transition/duration.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 315,
-      "gzip": 113,
+      "uncompressed": 362,
+      "gzip": 123,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7463,10 +7463,10 @@
       "name": "node_modules/d3-transition/src/transition/ease.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 216,
-      "gzip": 102,
+      "uncompressed": 268,
+      "gzip": 115,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7480,10 +7480,10 @@
       "name": "node_modules/d3-transition/src/transition/easeVarying.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 238,
-      "gzip": 98,
+      "uncompressed": 297,
+      "gzip": 115,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7498,9 +7498,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 344,
-      "gzip": 132,
+      "gzip": 126,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7515,9 +7515,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 309,
-      "gzip": 136,
+      "gzip": 129,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7531,10 +7531,10 @@
       "name": "node_modules/d3-transition/src/transition/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 555,
-      "gzip": 189,
+      "uncompressed": 952,
+      "gzip": 214,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7548,10 +7548,10 @@
       "name": "node_modules/d3-transition/src/transition/interpolate.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 120,
-      "gzip": 70,
+      "uncompressed": 178,
+      "gzip": 88,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7566,9 +7566,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 385,
-      "gzip": 150,
+      "gzip": 142,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7582,10 +7582,10 @@
       "name": "node_modules/d3-transition/src/transition/on.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 411,
-      "gzip": 168,
+      "uncompressed": 405,
+      "gzip": 156,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7599,10 +7599,10 @@
       "name": "node_modules/d3-transition/src/transition/remove.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 208,
-      "gzip": 95,
+      "uncompressed": 262,
+      "gzip": 106,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7616,10 +7616,10 @@
       "name": "node_modules/d3-transition/src/transition/schedule.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1903,
-      "gzip": 458,
+      "uncompressed": 1944,
+      "gzip": 449,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7633,10 +7633,10 @@
       "name": "node_modules/d3-transition/src/transition/select.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 419,
-      "gzip": 161,
+      "uncompressed": 420,
+      "gzip": 153,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7651,9 +7651,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 412,
-      "gzip": 163,
+      "gzip": 154,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7668,9 +7668,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 94,
-      "gzip": 61,
+      "gzip": 58,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7684,10 +7684,10 @@
       "name": "node_modules/d3-transition/src/transition/style.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1202,
-      "gzip": 284,
+      "uncompressed": 1290,
+      "gzip": 290,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7701,10 +7701,10 @@
       "name": "node_modules/d3-transition/src/transition/styleTween.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 497,
-      "gzip": 163,
+      "uncompressed": 557,
+      "gzip": 178,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7718,10 +7718,10 @@
       "name": "node_modules/d3-transition/src/transition/text.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 262,
-      "gzip": 95,
+      "uncompressed": 320,
+      "gzip": 113,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7735,10 +7735,10 @@
       "name": "node_modules/d3-transition/src/transition/textTween.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 434,
-      "gzip": 148,
+      "uncompressed": 495,
+      "gzip": 164,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7753,9 +7753,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 348,
-      "gzip": 140,
+      "gzip": 132,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7769,10 +7769,10 @@
       "name": "node_modules/d3-transition/src/transition/tween.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 984,
-      "gzip": 293,
+      "uncompressed": 1092,
+      "gzip": 297,
       "brotli": 0,
-      "parent": "dist/src-DWlRCrGP.js"
+      "parent": "dist/src-B2Bun3ge.js"
     },
     {
       "kind": "filesystem",
@@ -7786,10 +7786,10 @@
       "name": "node_modules/d3-zoom/dist/d3-zoom.mjs",
       "type": "script",
       "format": "esm",
-      "uncompressed": 10945,
-      "gzip": 2920,
+      "uncompressed": 10995,
+      "gzip": 2965,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "filesystem",
@@ -7810,10 +7810,10 @@
       "name": "node_modules/internmap/src/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 768,
-      "gzip": 247,
+      "uncompressed": 806,
+      "gzip": 255,
       "brotli": 0,
-      "parent": "dist/d3-scale-Co6zOOYk.js"
+      "parent": "dist/d3-scale-dzVyhUuZ.js"
     },
     {
       "kind": "filesystem",
@@ -9787,10 +9787,10 @@
       "name": "node_modules/stylis/src/Enum.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 89,
-      "gzip": 66,
+      "uncompressed": 78,
+      "gzip": 65,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -9804,10 +9804,10 @@
       "name": "node_modules/stylis/src/Middleware.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 139,
-      "gzip": 91,
+      "uncompressed": 140,
+      "gzip": 88,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -9821,10 +9821,10 @@
       "name": "node_modules/stylis/src/Parser.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 2200,
-      "gzip": 739,
+      "uncompressed": 2250,
+      "gzip": 737,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -9845,10 +9845,10 @@
       "name": "node_modules/stylis/src/Serializer.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 450,
-      "gzip": 193,
+      "uncompressed": 514,
+      "gzip": 221,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -9862,10 +9862,10 @@
       "name": "node_modules/stylis/src/Tokenizer.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 1598,
-      "gzip": 507,
+      "uncompressed": 1632,
+      "gzip": 508,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -9879,10 +9879,10 @@
       "name": "node_modules/stylis/src/Utility.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 380,
-      "gzip": 138,
+      "uncompressed": 419,
+      "gzip": 155,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -11373,10 +11373,10 @@
       "name": "node_modules/throttle-debounce/esm/index.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 684,
-      "gzip": 277,
+      "uncompressed": 682,
+      "gzip": 265,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -11482,9 +11482,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 520,
-      "gzip": 249,
+      "gzip": 238,
       "brotli": 0,
-      "parent": "dist/chordDiagram-DpnyH1E4.js"
+      "parent": "dist/chordDiagram-DfXS6fDp.js"
     },
     {
       "kind": "filesystem",
@@ -11498,10 +11498,10 @@
       "name": "src/erdDiagram.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3499,
-      "gzip": 1462,
+      "uncompressed": 3493,
+      "gzip": 1477,
       "brotli": 0,
-      "parent": "dist/erdDiagram-C7opozAE.js"
+      "parent": "dist/erdDiagram-CQ-CkMEl.js"
     },
     {
       "kind": "filesystem",
@@ -11516,7 +11516,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 1533,
-      "gzip": 388,
+      "gzip": 390,
       "brotli": 0,
       "parent": "dist/dpuse-tool-d3-visualiser.es.js"
     },
@@ -11532,10 +11532,10 @@
       "name": "src/networkDiagram.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 16952,
-      "gzip": 5079,
+      "uncompressed": 16898,
+      "gzip": 5099,
       "brotli": 0,
-      "parent": "dist/networkDiagram-BSzrL8r_.js"
+      "parent": "dist/networkDiagram-CrI9cr38.js"
     },
     {
       "kind": "filesystem",
@@ -11566,10 +11566,10 @@
       "name": "src/sankeyDiagram.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 3095,
-      "gzip": 1155,
+      "uncompressed": 3093,
+      "gzip": 1150,
       "brotli": 0,
-      "parent": "dist/sankeyDiagram-KzASX1lV.js"
+      "parent": "dist/sankeyDiagram-w2b9iy3_.js"
     },
     {
       "kind": "filesystem",
@@ -11583,10 +11583,10 @@
       "name": "src/tanStackCharts.ts",
       "type": "script",
       "format": "esm",
-      "uncompressed": 714,
-      "gzip": 358,
+      "uncompressed": 704,
+      "gzip": 349,
       "brotli": 0,
-      "parent": "dist/tanStackCharts-DUTLfuyF.js"
+      "parent": "dist/tanStackCharts-D0BNciH8.js"
     },
     {
       "kind": "filesystem",
@@ -11601,9 +11601,9 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 2001,
-      "gzip": 916,
+      "gzip": 917,
       "brotli": 0,
-      "parent": "dist/treeDiagram-DYKTiQdx.js"
+      "parent": "dist/treeDiagram-Cdeo7wKx.js"
     }
   ],
   "connections": [
@@ -11705,37 +11705,37 @@
     },
     {
       "kind": "entrypoint",
-      "source": "dist/chordDiagram-DpnyH1E4.js",
+      "source": "dist/chordDiagram-DfXS6fDp.js",
       "target": "src/chordDiagram.ts",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/erdDiagram-C7opozAE.js",
+      "source": "dist/erdDiagram-CQ-CkMEl.js",
       "target": "src/erdDiagram.ts",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/networkDiagram-BSzrL8r_.js",
+      "source": "dist/networkDiagram-CrI9cr38.js",
       "target": "src/networkDiagram.ts",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/sankeyDiagram-KzASX1lV.js",
+      "source": "dist/sankeyDiagram-w2b9iy3_.js",
       "target": "src/sankeyDiagram.ts",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/tanStackCharts-DUTLfuyF.js",
+      "source": "dist/tanStackCharts-D0BNciH8.js",
       "target": "src/tanStackCharts.ts",
       "original": null
     },
     {
       "kind": "entrypoint",
-      "source": "dist/treeDiagram-DYKTiQdx.js",
+      "source": "dist/treeDiagram-Cdeo7wKx.js",
       "target": "src/treeDiagram.ts",
       "original": null
     }
